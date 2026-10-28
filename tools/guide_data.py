@@ -151,3 +151,27 @@ WELL = [
   ("AUM", "Maduea Wan", "Sauna, sound baths and bonfire evenings, with good vegetarian food and a friendly crowd.", [("", "AUM Sound Healing Center Koh Phangan")]),
  ], "Booking ahead for massage and spa treatments is advisable."),
 ]
+
+# Parties page (parties.html): four groups of three venues the user picked.
+PARTIES = [
+ ("moon", "Moon parties", "The island's famous nights, timed by the moon. Check this month's dates before you plan.", [
+  ("Full Moon Party", "Haad Rin", "The legendary one. Thousands dance on the beach until sunrise, with fire shows, buckets and a sound system every few metres. Once a month; dates shift around Buddhist holidays.", [("", "Fullmoon Party koh Phangan|ChIJBzxzIgD9VDARoh9RKYYx_FM")]),
+  ("Half Moon Festival", "Baan Tai", "A big, produced festival in the jungle with huge stages and lights. Techno, progressive and psytrance, twice a month. Tickets are cheaper in advance.", [("", "Magical Forest by Halfmoon Festival|ChIJocFEdaz9VDARB01YGSd97H4")]),
+  ("Jungle Experience", "Baan Tai", "An open-air party in the Baan Tai jungle, with UV decor and melodic techno and house until dawn. Usually the night before the Full Moon.", [("", "Jungle Experience Koh Phangan|ChIJzQVE0qv9VDARerIg-zO4ljQ")]),
+ ], None),
+ ("jungle", "Jungle clubs", "Big sound systems hidden in the trees around Baan Tai.", [
+  ("OXA", "Baan Tai", "A polished open-air club deep in the jungle, with techno and melodic house. One of the island's best-reviewed nights out.", [("", "OXA Jungle Party|ChIJ_fbJtPL8VDAR8MZAPZqZo1A")]),
+  ("Waterfall Party", "Baan Tai", "Dance between waterfalls and jungle streams. House, techno and psytrance, several nights a month.", [("", "Waterfall Festival Koh Phangan|ChIJ1WAuvfv8VDARuVGN781wAZQ")]),
+  ("Retro Mountain", "Baan Tai", "A jungle club up the hill, with techno and house most weeks from Thursday to Sunday, plus Full Moon afterparties.", [("", "Retro Mountain Jungle Club Phangan|ChIJ7U9JMQD9VDARwMZtunZFrnc")]),
+ ], None),
+ ("beach", "Beach sessions", "Weekend nights by the sea, with sand between your toes.", [
+  ("Eden", "Haad Yuan", "Barefoot, underground and friendly. Deep, hypnotic electronic music every Saturday night into Sunday morning. Get there by longtail boat from Haad Rin.", [("", "Eden Garden Haad Yuan|ChIJTandsPL9VDARVeT9BVav2Bs")]),
+  ("Bamboo", "Haad Yuan", "Sunday sessions at Bambu Huts, from the afternoon until late. House, disco and melodic beats right on the beach.", [("", "Bambu Huts Haad Yuan|ChIJR_9cCSL9VDAR9nBeNk6I0nI")]),
+  ("Sabaii Bay", "Baan Tai", "A chilled beach club by day that turns into a party on Friday nights, from sunset into the night.", [("", "Sabaii Bay Beach Club Koh Phangan|ChIJWddVqHP9VDARVxMeFzOxJfw")]),
+ ], None),
+ ("local", "Close to home", "West-side nights, a short ride from Dalisay.", [
+  ("Hollystone", "Near Dalisay", "Just down the road! Famous for its Saturday parties, with electronic music from about 8 pm.", [("", "Hollystone Koh Phangan|ChIJ0WVWEAH-VDAR4uve8gISYHg")]),
+  ("Rasta Home", "Haad Yao", "Friday reggae nights with live bands and a DJ, in a relaxed and colourful spot.", [("", "Rasta Home Koh Phangan|ChIJw-sIdJUBVTARjS5HcshxS0g")]),
+  ("Seaboard", "Haad Yao", "Wednesday is the Bizarre Bazaar: a night market with music, food and drinks that runs late into the night.", [("", "Seaboard Bungalows Koh Phangan|ChIJ6RRAWZYBVTARbxR1rnU1-ic")]),
+ ], "Party safe: wear shoes, never swim at night, keep some cash on you and book a taxi home."),
+]
