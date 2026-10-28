@@ -23,7 +23,7 @@ SHORT = {"beaches": "Beaches", "hikes": "Hikes &amp; waterfalls", "boats": "Boat
          "nearby": "Near Dalisay", "thai": "Thai food", "markets": "Night markets",
          "coffee": "Coffee &amp; bakeries", "world": "Western food", "bars": "Viewpoints &amp; drinks",
          "fitness": "Gyms", "muaythai": "Muay Thai", "padel": "Sports &amp; games",
-         "moon": "Moon parties", "jungle": "Jungle clubs", "beach": "Beach sessions", "local": "Close to home", "ecstatic": "Ecstatic dance",
+         "moon": "Phangan classics", "jungle": "Jungle clubs", "beach": "Beach sessions", "local": "Close to home", "ecstatic": "Ecstatic dance",
          "yoga": "Yoga", "spa": "Massage &amp; spa"}
 
 EMERGENCY = '''<section class="section guide-group guide-group--emergency">
