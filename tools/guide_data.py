@@ -39,7 +39,7 @@ FOOD = [
   ("Happiness Restaurant", "", "Beachfront Thai food and seafood with views across Hin Kong Bay.", [("", "Happiness Restaurant Hin Kong Koh Phangan")]),
   ("L'Alcove", "", "A beachfront bistro for dinner, wine and sunset drinks.", [("", "Alcove Bistro Koh Phangan")]),
   ("Cintamani", "", "A cocktail bar and tapas restaurant with delightful decor and sunset views.", [("", "Cintamani Koh Phangan")]),
-  ("Mana Beach Bar Cafe", "", "A great beachside cocktail bar with DJs every night.", [("", "Mana Beach Bar Cafe Hin Kong Koh Phangan")]),
+  ("Mana Beach Bar Cafe", "", "A great beachside cocktail bar with DJs every night. Happy hour from 9 am to 7 pm.", [("", "Mana Beach Bar Cafe Hin Kong Koh Phangan")]),
   ("El Barrio", "", "Mexican food and cocktails. A fun choice for an evening out.", [("", "El Barrio Hin Kong Koh Phangan")]),
   ("Dar Mansour", "", "Moroccan dining with slow-cooked tagines and a candlelit garden setting. Reserve ahead and ask about pre-ordering.", [("", "Dar Mansour Koh Phangan")]),
   ("Sati Pot", "", "Persian food with fragrant rice dishes and rich flavours.", [("", "Sati Pot Koh Phangan")]),
