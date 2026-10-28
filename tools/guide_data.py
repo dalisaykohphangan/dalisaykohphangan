@@ -67,7 +67,7 @@ FOOD = [
   ("Balance Specialty Coffee", "Maduea Wan", "Specialty coffee and brunch. A nice stop while exploring the island.", [("", "Balance Specialty Coffee Koh Phangan")]),
   ("Bubba's Coffee", "3 locations", "Specialty coffee, breakfast and brunch, with three locations around the island.", [("Thong Sala", "Bubbas Coffee Thong Sala Koh Phangan"), ("Baan Tai", "Bubbas Coffee Baan Tai Koh Phangan"), ("Haad Diao", "Bubbas Roastery Koh Phangan")]),
   ("Cookies", "2 locations", "A relaxed spot for good coffee and a hearty breakfast.", [("Hin Kong", "Little Cookies Koh Phangan"), ("Sri Thanu", "Cookies Cafe Koh Phangan")]),
-  ("Pura Vida Cafe", "2 locations", "Breakfast, brunch and coffee, with vegetarian and vegan options. There's a second cafe at Haad Yao beach.", [("Hin Kong", "Pura Vida Hin Kong"), ("Haad Yao", "Pura vida cafe Koh Phangan|ChIJEeOrNcABVTAR_HVTgHXDCQs")]),
+  ("Pura Vida Cafe", "2 locations", "Breakfast, brunch and coffee, with vegetarian and vegan options.", [("Hin Kong", "Pura Vida Hin Kong"), ("Haad Yao", "Pura vida cafe Koh Phangan|ChIJEeOrNcABVTAR_HVTgHXDCQs")]),
   ("Indigo Specialty Coffee &amp; Bakery", "Hin Kong", "A lovely spot for coffee, breakfast, brunch and freshly baked treats.", [("", "Indigo Specialty Coffee Bakery Koh Phangan")]),
   ("Kaif", "Chaloklum", "A beachfront cafe, restaurant and deli for coffee, breakfast, brunch or a relaxed meal overlooking the bay.", [("", "Kaif Chaloklum Koh Phangan")]),
   ("Bar Nena", "Thong Sala", "An Italian cafe and bakery for coffee, pastries, focaccia and pizza slices.", [("", "Bar Nena Koh Phangan")]),
