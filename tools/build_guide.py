@@ -334,7 +334,7 @@ ed_page("parties.html", "page-guide--party",
             "jungle": [(P + "light-tunnel.jpg", "A tunnel of pink and blue lights over a crowd"), (P + "decks.jpg", "A DJ mixer glowing in the dark")],
             "beach": [(P + "festival-girl.jpg", "A woman dancing with her hand in the air at a party"), (P + "fire-dancer.jpg", "A woman performing a fire show at night")],
             "local": [(P + "disco-balls.jpg", "Red disco balls"), (P + "dj.jpg", "A DJ at the controls under red light")],
-            "ecstatic": [(P + "spinning-dancer.jpg", "A dancer spinning in flowing white"), (P + "sunset-dancer.jpg", "A dancer's silhouette at sunset")],
+            "ecstatic": [(P + "dance-group.jpg", "A group dancing freely in purple light"), (P + "dance-flow.jpg", "Dancers moving together in purple light")],
         })
 
 # Emergency & things to know page: parked for now (user: "save it for future use").
