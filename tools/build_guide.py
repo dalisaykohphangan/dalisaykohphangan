@@ -322,7 +322,7 @@ ed_page("parties.html", "page-guide--party",
         "Party<br>nights",
         "Full moons, jungle clubs and barefoot beach nights. Our pick of the island's best parties.",
         "dance till sunrise ↓",
-        (P + "hero.jpg", "A crowd with their hands in the air under purple stage lights"),
+        (P + "hero.jpg", "A crowd in front of a stage lit in green and purple"),
         ("todo.html", "Things to do"),
         [("", PARTIES)],
         ("Need a ride home?",
@@ -330,10 +330,10 @@ ed_page("parties.html", "page-guide--party",
         "Party Nights — Dalisay Koh Phangan",
         "Dalisay's guide to Koh Phangan parties: Full Moon, Half Moon, jungle clubs, beach sessions and nights close to Dalisay.",
         photos={
-            "moon": [(P + "fire.jpg", "Fire performers on a beach at night"), (P + "moon.jpg", "A full moon over the sea")],
-            "jungle": [(P + "lasers.jpg", "Pink lasers over a dancing crowd"), (P + "stage.jpg", "A crowd in front of a stage lit in green")],
-            "beach": [(P + "sunset-hands.jpg", "Silhouettes with raised hands at sunset"), (P + "beach-friends.jpg", "Friends celebrating on a beach at sunset")],
-            "local": [(P + "reggae.jpg", "A musician performing at a reggae night"), (P + "decks.jpg", "A DJ mixer glowing in the dark")],
+            "moon": [(P + "fire-crew.jpg", "Fire performers on the sand at night"), (P + "fire-dancer.jpg", "A fire dancer in the dark")],
+            "jungle": [(P + "light-tunnel.jpg", "A tunnel of pink and blue lights over a crowd"), (P + "decks.jpg", "A DJ mixer glowing in the dark")],
+            "beach": [(P + "sunset-crowd.jpg", "A crowd on the beach watching the sunset"), (P + "chicken.jpg", "A curious chicken peering through a wire fence")],
+            "local": [(P + "disco-balls.jpg", "Red disco balls"), (P + "dj.jpg", "A DJ at the controls under red light")],
         })
 
 # Emergency & things to know page: parked for now (user: "save it for future use").
