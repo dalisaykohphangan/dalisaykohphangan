@@ -23,7 +23,7 @@ SHORT = {"beaches": "Beaches", "hikes": "Hikes &amp; waterfalls", "boats": "Boat
          "nearby": "Near Dalisay", "thai": "Thai food", "markets": "Night markets",
          "coffee": "Coffee &amp; bakeries", "world": "Western food", "bars": "Viewpoints &amp; drinks",
          "fitness": "Gyms", "muaythai": "Muay Thai", "padel": "Sports &amp; games",
-         "moon": "Moon parties", "jungle": "Jungle clubs", "beach": "Beach sessions", "local": "Close to home",
+         "moon": "Moon parties", "jungle": "Jungle clubs", "beach": "Beach sessions", "local": "Close to home", "ecstatic": "Ecstatic dance",
          "yoga": "Yoga", "spa": "Massage &amp; spa"}
 
 EMERGENCY = '''<section class="section guide-group guide-group--emergency">
@@ -334,6 +334,7 @@ ed_page("parties.html", "page-guide--party",
             "jungle": [(P + "light-tunnel.jpg", "A tunnel of pink and blue lights over a crowd"), (P + "decks.jpg", "A DJ mixer glowing in the dark")],
             "beach": [(P + "festival-girl.jpg", "A woman dancing with her hand in the air at a party"), (P + "fire-dancer.jpg", "A woman performing a fire show at night")],
             "local": [(P + "disco-balls.jpg", "Red disco balls"), (P + "dj.jpg", "A DJ at the controls under red light")],
+            "ecstatic": [(P + "spinning-dancer.jpg", "A dancer spinning in flowing white"), (P + "sunset-dancer.jpg", "A dancer's silhouette at sunset")],
         })
 
 # Emergency & things to know page: parked for now (user: "save it for future use").
