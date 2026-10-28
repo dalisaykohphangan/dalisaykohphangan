@@ -332,7 +332,7 @@ ed_page("parties.html", "page-guide--party",
         photos={
             "moon": [(P + "beach-dusk.jpg", "A crowd gathering on the beach at dusk"), (P + "fire-spin.jpg", "Fire spinning in a bright circle on the sand")],
             "jungle": [(P + "light-tunnel.jpg", "A tunnel of pink and blue lights over a crowd"), (P + "decks.jpg", "A DJ mixer glowing in the dark")],
-            "beach": [(P + "sunset-crowd.jpg", "A crowd on the beach watching the sunset"), (P + "fire-show.jpg", "A crowd watching fire dancers on the beach at night")],
+            "beach": [(P + "festival-girl.jpg", "A woman dancing with her hand in the air at a party"), (P + "fire-dancer.jpg", "A woman performing a fire show at night")],
             "local": [(P + "disco-balls.jpg", "Red disco balls"), (P + "dj.jpg", "A DJ at the controls under red light")],
         })
 
