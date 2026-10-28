@@ -3675,3 +3675,27 @@ body.page-ed.page-guide--party {
     min-height: clamp(18rem, 70vw, 26rem);
   }
 }
+
+/* Phones and small tablets: the section icon gets its own column beside the
+   title instead of floating over the intro text. */
+@media (max-width: 860px) {
+  .ed-sec__head {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+
+  .ed-sec__title {
+    padding-right: 0;
+  }
+
+  .ed-sec__sticker {
+    position: static;
+    grid-column: 3;
+    grid-row: 1;
+    align-self: center;
+    width: clamp(3.5rem, 14vw, 5.5rem);
+  }
+
+  .ed-sec__intro {
+    grid-column: 1 / -1;
+  }
+}
