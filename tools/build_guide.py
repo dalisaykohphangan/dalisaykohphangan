@@ -269,8 +269,11 @@ ed_page("todo.html", "page-guide--todo",
         ("assets/img/guide/beaches.jpg", "Clear turquoise water, granite boulders and a longtail boat in a Koh Phangan bay"),
         ("food.html", "Eat &amp; drink"),
         [("Part one: explore the island", EXPLORE), ("Part two: stay active &amp; unwind", WELL)],
-        ("Tell us what you enjoy",
-         "We'll help you plan your days, arrange boat trips and diving, and point you to the right trail."),
+        ("Need help getting around?",
+         'Rent a scooter from Mena, just down the road from Dalisay: '
+         '<a href="tel:+66827567582">082 756 7582</a> · '
+         '<a href="https://www.google.com/maps/search/?api=1&amp;query=Mena+motorbike+for+rent+Koh+Phangan&amp;query_place_id=ChIJia5OnSr_VDARWD6SvJwPCjQ" target="_blank" rel="noopener">Map ↗</a>. '
+         "We'll also help you plan your days, arrange boat trips and diving, and point you to the right trail."),
         "Things to Do — Dalisay Koh Phangan",
         "Dalisay's guide to things to do on Koh Phangan: beaches, hikes, waterfalls, boat trips, gyms, yoga and spas.")
 
@@ -317,8 +320,12 @@ def ed_calls(num, title, intro, rows):
 """
 
 
+# Party nights page: set False to keep it out of a publish while it is still a draft.
+BUILD_PARTIES = True
+
 P = "assets/img/parties/"
-ed_page("parties.html", "page-guide--party",
+if BUILD_PARTIES:
+  ed_page("parties.html", "page-guide--party",
         "Party<br>nights",
         "Full moons, jungle clubs and barefoot beach nights. Our pick of the island's best parties.",
         "dance till sunrise ↓",
