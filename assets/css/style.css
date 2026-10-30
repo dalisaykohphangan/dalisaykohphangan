@@ -3743,3 +3743,7 @@ body.page-ed.page-guide--party {
   -webkit-mask-image: linear-gradient(to bottom, #000 50%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 50%, transparent 100%);
 }
+
+.page-guide--party .ed-hero__photo img {
+  filter: none;
+}
