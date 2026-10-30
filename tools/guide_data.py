@@ -158,11 +158,11 @@ PARTIES = [
   ("Full Moon Party", "Haad Rin", "The legendary one. Thousands dance on the beach until sunrise, with fire shows, buckets and a sound system every few metres. Once a month; dates shift around Buddhist holidays.", [("", "Fullmoon Party koh Phangan|ChIJBzxzIgD9VDARoh9RKYYx_FM")]),
   ("Half Moon Festival", "Baan Tai", "A big, produced festival in the jungle with huge stages and lights. Techno, progressive and psytrance, twice a month. Tickets are cheaper in advance.", [("", "Magical Forest by Halfmoon Festival|ChIJocFEdaz9VDARB01YGSd97H4")]),
   ("Jungle Experience", "Baan Tai", "An open-air party in the Baan Tai jungle, with UV decor and melodic techno and house until dawn. Usually the night before the Full Moon.", [("", "Jungle Experience Koh Phangan|ChIJzQVE0qv9VDARerIg-zO4ljQ")]),
-  ("Utopia", "Than Sadet road", "Big festival nights in the jungle, with international headliners around New Year and peak season. Keep an eye on the line-ups.", [("", "Utopia Events Koh Phangan|ChIJ3T5TCnv9VDARtzitkviXlSw")]),
+  ("Waterfall Party", "Baan Tai", "Dance between waterfalls and jungle streams. House, techno and psytrance, several nights a month.", [("", "Waterfall Festival Koh Phangan|ChIJ1WAuvfv8VDARuVGN781wAZQ")]),
  ], None),
  ("jungle", "Jungle clubs", "Big sound systems hidden in the trees around Baan Tai.", [
   ("OXA", "Baan Tai", "A polished open-air club deep in the jungle, with techno and melodic house. One of the island's best-reviewed nights out.", [("", "OXA Jungle Party|ChIJ_fbJtPL8VDAR8MZAPZqZo1A")]),
-  ("Waterfall Party", "Baan Tai", "Dance between waterfalls and jungle streams. House, techno and psytrance, several nights a month.", [("", "Waterfall Festival Koh Phangan|ChIJ1WAuvfv8VDARuVGN781wAZQ")]),
+  ("Utopia", "Than Sadet road", "Big festival nights in the jungle, with international headliners around New Year and peak season. Keep an eye on the line-ups.", [("", "Utopia Events Koh Phangan|ChIJ3T5TCnv9VDARtzitkviXlSw")]),
   ("Retro Mountain", "Baan Tai", "A jungle club up the hill, with techno and house most weeks from Thursday to Sunday, plus Full Moon afterparties.", [("", "Retro Mountain Jungle Club Phangan|ChIJ7U9JMQD9VDARwMZtunZFrnc")]),
   ("Unclave", "Baan Tai", "A hidden jungle club off Than Sadet Road, with an intimate vibe, a powerful sound system and carefully chosen electronic music.", [("", "Unclave Phangan|ChIJfUCIUWn9VDARQeb0JEYhwnI")]),
  ], None),
