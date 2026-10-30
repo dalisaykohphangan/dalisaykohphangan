@@ -3738,10 +3738,16 @@ body.page-ed.page-guide--party {
   z-index: 4;
 }
 
-/* Parties header photo melts into the dark background at the bottom. */
+/* Parties header photo melts into the dark background at the bottom and sides. */
 .page-guide--party .ed-hero__photo {
-  -webkit-mask-image: linear-gradient(to bottom, #000 50%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 50%, transparent 100%);
+  -webkit-mask-image:
+    linear-gradient(to bottom, #000 50%, transparent 100%),
+    linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to bottom, #000 50%, transparent 100%),
+    linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%);
+  mask-composite: intersect;
 }
 
 .page-guide--party .ed-hero__photo img {
