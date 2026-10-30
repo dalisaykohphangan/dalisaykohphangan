@@ -340,7 +340,7 @@ if BUILD_PARTIES:
         "Party Nights — Dalisay Koh Phangan",
         "Dalisay's guide to Koh Phangan parties: Full Moon, Half Moon, jungle clubs, beach sessions and nights close to Dalisay.",
         photos={
-            "moon": [(P + "smoke-crowd.jpg", "Hands in the air under pink smoke and blue light"), (P + "uv-hands.jpg", "Hands glowing with green UV paint")],
+            "moon": [(P + "smoke-crowd.jpg", "Hands in the air under green smoke and blue light"), (P + "uv-hands.jpg", "Hands glowing with green UV paint")],
             "jungle": [(P + "stage.jpg", "A crowd in front of a stage lit in green and purple"), (P + "decks.jpg", "A DJ mixer glowing in the dark")],
             "beach": [(P + "uv-paint.jpg", "A woman covered in glowing orange UV body paint"), (P + "fire-dancer.jpg", "A woman performing a fire show at night")],
             "local": [(P + "disco-balls.jpg", "Red disco balls"), (P + "crowd-red.jpg", "A crowd with hands in the air under red stage lights")],
