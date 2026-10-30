@@ -342,7 +342,7 @@ if BUILD_PARTIES:
         photos={
             "moon": [(P + "smoke-crowd.jpg", "Hands in the air under pink smoke and blue light"), (P + "uv-hands.jpg", "Hands glowing with green UV paint")],
             "jungle": [(P + "stage.jpg", "A crowd in front of a stage lit in green and purple"), (P + "decks.jpg", "A DJ mixer glowing in the dark")],
-            "beach": [(P + "festival-girl.jpg", "A woman dancing with her hand in the air at a party"), (P + "fire-dancer.jpg", "A woman performing a fire show at night")],
+            "beach": [(P + "beach-dancer.jpg", "Friends dancing on the beach in the sun, one with her arms in the air"), (P + "fire-dancer.jpg", "A woman performing a fire show at night")],
             "local": [(P + "disco-balls.jpg", "Red disco balls"), (P + "dj.jpg", "A DJ at the controls under red light")],
             "ecstatic": [(P + "ecstatic-group.jpg", "Dancers reaching up together in blue and green light"), (P + "ecstatic-light.jpg", "A dancer's silhouette surrounded by swirls of pink and blue light")],
         })
