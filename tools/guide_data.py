@@ -160,7 +160,7 @@ PARTIES = [
   ("Jungle Experience", "Baan Tai", "An open-air party in the Baan Tai jungle, with UV decor and melodic techno and house until dawn. Usually the night before the Full Moon.", [("", "Jungle Experience Koh Phangan|ChIJzQVE0qv9VDARerIg-zO4ljQ")]),
   ("Waterfall Party", "Baan Tai", "Dance between waterfalls and jungle streams. House, techno and psytrance, several nights a month.", [("", "Waterfall Festival Koh Phangan|ChIJ1WAuvfv8VDARuVGN781wAZQ")]),
  ], None),
- ("jungle", "In the jungle", "Big sound systems hidden in the trees in the centre of the island.", [
+ ("jungle", "In the jungle", "Big sound systems hidden in the centre of the island.", [
   ("OXA", "Baan Tai", "A polished open-air club deep in the jungle, with techno and melodic house. One of the island's best-reviewed nights out.", [("", "OXA Jungle Party|ChIJ_fbJtPL8VDAR8MZAPZqZo1A")]),
   ("Utopia", "Than Sadet road", "Big festival nights in the jungle, with international headliners around New Year and peak season. Keep an eye on the line-ups.", [("", "Utopia Events Koh Phangan|ChIJ3T5TCnv9VDARtzitkviXlSw")]),
   ("Retro Mountain", "Baan Tai", "A jungle club up the hill, with techno and house most weeks from Thursday to Sunday, plus Full Moon afterparties.", [("", "Retro Mountain Jungle Club Phangan|ChIJ7U9JMQD9VDARwMZtunZFrnc")]),

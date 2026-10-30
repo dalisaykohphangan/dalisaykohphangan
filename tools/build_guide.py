@@ -344,7 +344,7 @@ if BUILD_PARTIES:
             "jungle": [(P + "stage.jpg", "A crowd in front of a stage lit in green and purple"), (P + "decks.jpg", "A DJ mixer glowing in the dark")],
             "beach": [(P + "uv-paint.jpg", "A woman covered in glowing orange UV body paint"), (P + "fire-dancer.jpg", "A woman performing a fire show at night")],
             "local": [(P + "disco-balls.jpg", "Red disco balls"), (P + "dj.jpg", "A DJ at the controls under red light")],
-            "ecstatic": [(P + "ecstatic-group.jpg", "Dancers reaching up together in blue and green light"), (P + "ecstatic-light.jpg", "A dancer's silhouette surrounded by swirls of pink and blue light")],
+            "ecstatic": [(P + "ecstatic-group.jpg", "Dancers reaching up together in blue and green light"), (P + "ecstatic-dancer.jpg", "A dancer lost in the music, blurred by movement in pink and green light")],
         })
 
 # Emergency & things to know page: parked for now (user: "save it for future use").
