@@ -331,7 +331,7 @@ if BUILD_PARTIES:
         "Party<br>nights",
         "Full moons, jungle clubs and barefoot beach nights. Our pick of the island's best parties.",
         "dance till sunrise ↓",
-        (P + "hero.jpg", "A crowd in front of a stage lit in green and purple"),
+        (P + "hero.jpg", "Silhouettes of a dancing crowd under pink and purple stage lights"),
         ("todo.html", "Things to do"),
         [("", PARTIES)],
         ("Need a ride home?",

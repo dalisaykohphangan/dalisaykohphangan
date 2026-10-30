@@ -3737,3 +3737,9 @@ body.page-ed.page-guide--party {
   transform: rotate(-3deg);
   z-index: 4;
 }
+
+/* Parties header photo melts into the dark background at the bottom. */
+.page-guide--party .ed-hero__photo {
+  -webkit-mask-image: linear-gradient(to bottom, #000 50%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 50%, transparent 100%);
+}
