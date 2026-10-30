@@ -205,7 +205,7 @@ def ed_section(num, gid, title, intro, items, note, photos=None):
         side = "left" if num % 2 else "right"
         figs = "".join(f'<figure class="ed-collage__photo ed-collage__photo--{k}"><img src="{src}" alt="{alt}" '
                        f'loading="lazy" decoding="async"></figure>' for k, (src, alt) in enumerate(photos, 1))
-        places = (f'<div class="ed-collage-row ed-collage-row--{side}"><div class="ed-collage">{figs}</div>'
+        places = (f'<div class="ed-collage-row ed-collage-row--{side}"><div class="ed-collage ed-collage--{len(photos)}">{figs}</div>'
                   f'{places.replace("ed-list", "ed-list ed-list--single", 1)}</div>')
     h = (f'<section class="ed-sec" id="{gid}">\n  <div class="wrap">\n    <header class="ed-sec__head">\n'
          f'      <span class="ed-num">{num:02d}</span>\n      <h2 class="ed-sec__title">{title}</h2>\n'
@@ -340,7 +340,7 @@ if BUILD_PARTIES:
         "Party Nights — Dalisay Koh Phangan",
         "Dalisay's guide to Koh Phangan parties: Full Moon, Half Moon, jungle clubs, beach sessions and nights close to Dalisay.",
         photos={
-            "moon": [(P + "sunset-crowd.jpg", "A crowd on the beach at sunset"), (P + "fire-show.jpg", "A crowd watching fire dancers on the beach at night")],
+            "moon": [(P + "smoke-crowd.jpg", "Hands in the air under pink smoke and blue light"), (P + "uv-hands.jpg", "Hands glowing with green UV paint")],
             "jungle": [(P + "light-tunnel.jpg", "A tunnel of pink and blue lights over a crowd"), (P + "decks.jpg", "A DJ mixer glowing in the dark")],
             "beach": [(P + "festival-girl.jpg", "A woman dancing with her hand in the air at a party"), (P + "fire-dancer.jpg", "A woman performing a fire show at night")],
             "local": [(P + "disco-balls.jpg", "Red disco balls"), (P + "dj.jpg", "A DJ at the controls under red light")],
