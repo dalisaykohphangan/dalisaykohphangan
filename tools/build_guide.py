@@ -330,7 +330,7 @@ P = "assets/img/parties/"
 if BUILD_PARTIES:
   ed_page("parties.html", "page-guide--party",
         "Party<br>nights",
-        "Full moons, jungle clubs and barefoot beach nights. Our pick of the island's best parties.",
+        "Our pick of the island's best parties.",
         "dance till sunrise ↓",
         (P + "hero.jpg", "Silhouettes of a dancing crowd under pink and purple stage lights"),
         ("todo.html", "Things to do"),
