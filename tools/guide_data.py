@@ -176,7 +176,7 @@ PARTIES = [
   ("Hollystone", "Near Dalisay", "Just down the road! Famous for its Saturday parties, with electronic music from about 8 pm.", [("", "Hollystone Koh Phangan|ChIJ0WVWEAH-VDAR4uve8gISYHg")]),
   ("Rasta Home", "Haad Yao", "Friday reggae nights with live bands and a DJ, in a relaxed and colourful spot.", [("", "Rasta Home Koh Phangan|ChIJw-sIdJUBVTARjS5HcshxS0g")]),
   ("Seaboard", "Haad Yao", "Wednesday is the Bizarre Bazaar: a night market with music, food and drinks that runs late into the night.", [("", "Seaboard Bungalows Koh Phangan|ChIJ6RRAWZYBVTARbxR1rnU1-ic")]),
-  ("Soundgarden", "Thong Sala", "A multi-level bar built around a big tree in town, with live music and cocktails late into the night.", [("", "Sound Garden Koh Phangan|ChIJ_Qxtmnn_VDARnD4UUrKNHJE")]),
+  ("Soundgarden", "Thong Sala", "Something special right in the centre of Thong Sala: a crazy multi-level tree house with DJs late into the night.", [("", "Sound Garden Koh Phangan|ChIJ_Qxtmnn_VDARnD4UUrKNHJE")]),
  ], None),
  ("ecstatic", "Ecstatic dance", "Barefoot, alcohol-free dance journeys with a DJ, ending in a sound bath. Pure joy.", [
   ("RISE at Pyramid Yoga", "Haad Yao hills", "Every Sunday from 10:30 am to 2:30 pm. Dance your heart out in the hills, then melt into a sound bath.", [("", "Pyramid Yoga Koh Phangan")]),
