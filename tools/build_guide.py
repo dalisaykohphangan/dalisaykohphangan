@@ -161,7 +161,8 @@ def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
     # Header: highlight Island Guide; phone menu: highlight this guide page (the footer links stay plain).
     html = html.replace('<a href="todo.html">Island Guide</a>', '<a href="todo.html" aria-current="page">Island Guide</a>', 1)
     own = {"todo.html": '<a href="todo.html">Things to do</a>',
-           "food.html": '<a href="food.html">Eat &amp; drink</a>'}.get(filename)
+           "food.html": '<a href="food.html">Eat &amp; drink</a>',
+           "parties.html": '<a href="parties.html">Party nights</a>'}.get(filename)
     if own:
         html = html.replace(own, own.replace("<a ", '<a aria-current="page" ', 1), 1)
     extra = " page-ed" if editorial else ""
