@@ -23,7 +23,7 @@ SHORT = {"beaches": "Beaches", "hikes": "Hikes &amp; waterfalls", "boats": "Boat
          "nearby": "Near Dalisay", "thai": "Thai food", "markets": "Night markets",
          "coffee": "Coffee &amp; bakeries", "world": "Western food", "bars": "Viewpoints &amp; drinks",
          "fitness": "Gyms", "muaythai": "Muay Thai", "padel": "Sports &amp; games",
-         "moon": "Phangan classics", "jungle": "Jungle clubs", "beach": "Beach sessions", "local": "Close to home", "ecstatic": "Ecstatic dance",
+         "moon": "Phangan classics", "jungle": "In the jungle", "beach": "Beach sessions", "local": "Close to home", "ecstatic": "Ecstatic dance",
          "yoga": "Yoga", "spa": "Massage &amp; spa"}
 
 EMERGENCY = '''<section class="section guide-group guide-group--emergency">
@@ -161,7 +161,8 @@ def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
     # Header: highlight Island Guide; phone menu: highlight this guide page (the footer links stay plain).
     html = html.replace('<a href="todo.html">Island Guide</a>', '<a href="todo.html" aria-current="page">Island Guide</a>', 1)
     own = {"todo.html": '<a href="todo.html">Things to do</a>',
-           "food.html": '<a href="food.html">Eat &amp; drink</a>'}.get(filename)
+           "food.html": '<a href="food.html">Eat &amp; drink</a>',
+           "parties.html": '<a href="parties.html">Party nights</a>'}.get(filename)
     if own:
         html = html.replace(own, own.replace("<a ", '<a aria-current="page" ', 1), 1)
     extra = " page-ed" if editorial else ""
@@ -205,7 +206,7 @@ def ed_section(num, gid, title, intro, items, note, photos=None):
         side = "left" if num % 2 else "right"
         figs = "".join(f'<figure class="ed-collage__photo ed-collage__photo--{k}"><img src="{src}" alt="{alt}" '
                        f'loading="lazy" decoding="async"></figure>' for k, (src, alt) in enumerate(photos, 1))
-        places = (f'<div class="ed-collage-row ed-collage-row--{side}"><div class="ed-collage">{figs}</div>'
+        places = (f'<div class="ed-collage-row ed-collage-row--{side}"><div class="ed-collage ed-collage--{len(photos)}">{figs}</div>'
                   f'{places.replace("ed-list", "ed-list ed-list--single", 1)}</div>')
     h = (f'<section class="ed-sec" id="{gid}">\n  <div class="wrap">\n    <header class="ed-sec__head">\n'
          f'      <span class="ed-num">{num:02d}</span>\n      <h2 class="ed-sec__title">{title}</h2>\n'
@@ -323,7 +324,7 @@ def ed_calls(num, title, intro, rows):
 
 
 # Party nights page: set False to keep it out of a publish while it is still a draft.
-BUILD_PARTIES = False
+BUILD_PARTIES = True
 
 P = "assets/img/parties/"
 if BUILD_PARTIES:
@@ -331,7 +332,7 @@ if BUILD_PARTIES:
         "Party<br>nights",
         "Full moons, jungle clubs and barefoot beach nights. Our pick of the island's best parties.",
         "dance till sunrise ↓",
-        (P + "hero.jpg", "A crowd in front of a stage lit in green and purple"),
+        (P + "hero.jpg", "Silhouettes of a dancing crowd under pink and purple stage lights"),
         ("todo.html", "Things to do"),
         [("", PARTIES)],
         ("Need a ride home?",
@@ -340,11 +341,11 @@ if BUILD_PARTIES:
         "Party Nights — Dalisay Koh Phangan",
         "Dalisay's guide to Koh Phangan parties: Full Moon, Half Moon, jungle clubs, beach sessions and nights close to Dalisay.",
         photos={
-            "moon": [(P + "sunset-crowd.jpg", "A crowd on the beach at sunset"), (P + "fire-show.jpg", "A crowd watching fire dancers on the beach at night")],
-            "jungle": [(P + "light-tunnel.jpg", "A tunnel of pink and blue lights over a crowd"), (P + "decks.jpg", "A DJ mixer glowing in the dark")],
-            "beach": [(P + "festival-girl.jpg", "A woman dancing with her hand in the air at a party"), (P + "fire-dancer.jpg", "A woman performing a fire show at night")],
-            "local": [(P + "disco-balls.jpg", "Red disco balls"), (P + "dj.jpg", "A DJ at the controls under red light")],
-            "ecstatic": [(P + "ecstatic-group.jpg", "Dancers reaching up together in blue and green light"), (P + "ecstatic-light.jpg", "A dancer's silhouette surrounded by swirls of pink and blue light")],
+            "moon": [(P + "smoke-crowd.jpg", "Hands in the air under green smoke and blue light"), (P + "uv-hands.jpg", "Hands glowing with green UV paint")],
+            "jungle": [(P + "stage.jpg", "A crowd in front of a stage lit in green and purple"), (P + "decks.jpg", "A DJ mixer glowing in the dark")],
+            "beach": [(P + "palm-sunset.jpg", "Palm trees against a pink and purple sunset over the sea"), (P + "dj-sunset.jpg", "A DJ's hands on the decks against a sunset sky")],
+            "local": [(P + "disco-balls.jpg", "Red disco balls"), (P + "crowd-red.jpg", "A crowd with hands in the air under red stage lights")],
+            "ecstatic": [(P + "ecstatic-group.jpg", "Dancers reaching up together in blue and green light"), (P + "ecstatic-dancer.jpg", "A dancer lost in the music, blurred by movement in blue and red light")],
         })
 
 # Emergency & things to know page: parked for now (user: "save it for future use").

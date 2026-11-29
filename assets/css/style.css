@@ -3699,3 +3699,57 @@ body.page-ed.page-guide--party {
     grid-column: 1 / -1;
   }
 }
+
+/* Four-photo collage: a looser, taller pile of prints. */
+.ed-collage--4 {
+  min-height: 0;
+  aspect-ratio: 1 / 0.95;
+}
+
+.ed-collage--4 .ed-collage__photo--1 {
+  top: 0;
+  left: 0;
+  width: 58%;
+  transform: rotate(-5deg);
+}
+
+.ed-collage--4 .ed-collage__photo--2 {
+  top: 12%;
+  right: 0;
+  bottom: auto;
+  width: 52%;
+  transform: rotate(4deg);
+}
+
+.ed-collage--4 .ed-collage__photo--3 {
+  bottom: 4%;
+  left: 4%;
+  width: 46%;
+  transform: rotate(3deg);
+  z-index: 3;
+}
+
+.ed-collage--4 .ed-collage__photo--4 {
+  position: absolute;
+  right: 2%;
+  bottom: 0;
+  width: 54%;
+  transform: rotate(-3deg);
+  z-index: 4;
+}
+
+/* Parties header photo melts into the dark background at the bottom and sides. */
+.page-guide--party .ed-hero__photo {
+  -webkit-mask-image:
+    linear-gradient(to bottom, #000 50%, transparent 100%),
+    linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to bottom, #000 50%, transparent 100%),
+    linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%);
+  mask-composite: intersect;
+}
+
+.page-guide--party .ed-hero__photo img {
+  filter: none;
+}
