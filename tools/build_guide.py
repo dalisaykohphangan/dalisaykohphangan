@@ -269,7 +269,7 @@ ed_page("todo.html", "page-guide--todo",
         "go explore ↓",
         ("assets/img/guide/beaches.jpg", "Clear turquoise water, granite boulders and a longtail boat in a Koh Phangan bay"),
         ("food.html", "Eat &amp; drink"),
-        [("Part one: explore the island", EXPLORE), ("Part two: stay active &amp; unwind", WELL)],
+        [("Explore the island", EXPLORE), ("Stay active &amp; unwind", WELL)],
         ("Need help getting around?",
          'Rent a scooter from Mena, just down the road from Dalisay: '
          '<a href="tel:+66827567582">082 756 7582</a> · '
