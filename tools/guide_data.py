@@ -167,8 +167,8 @@ PARTIES = [
   ("Unclave", "Baan Tai", "A hidden jungle club off Than Sadet Road, with an intimate vibe, a powerful sound system and carefully chosen electronic music.", [("", "Unclave Phangan|ChIJfUCIUWn9VDARQeb0JEYhwnI")]),
  ], None),
  ("beach", "Beach sessions", "Weekend nights by the sea, with sand between your toes.", [
-  ("Eden", "Haad Yuan", "Barefoot, underground and friendly. Deep, hypnotic electronic music every Saturday night into Sunday morning. Get there by longtail boat from Haad Rin.", [("", "Eden Garden Haad Yuan|ChIJTandsPL9VDARVeT9BVav2Bs")]),
-  ("Bambū", "Haad Yuan", "Sunday sessions at Bambū Huts, from the afternoon until late. House, disco and melodic beats right on the beach.", [("", "Bambu Huts Haad Yuan|ChIJR_9cCSL9VDAR9nBeNk6I0nI")]),
+  ("Eden", "Haad Yuan", "Barefoot, underground and friendly. Deep, hypnotic electronic music every Saturday night into Sunday morning. Get there by longtail boat from Haad Rin, or by taxi from Baan Tai (a bumpy ride through the jungle!).", [("", "Eden Garden Haad Yuan|ChIJTandsPL9VDARVeT9BVav2Bs")]),
+  ("Bambū", "Haad Yuan", "Sunday sessions at Bambū Huts, from the afternoon until late. House, disco and melodic beats right on the beach. Get there by longtail boat from Haad Rin, or by taxi from Baan Tai (a bumpy ride through the jungle!).", [("", "Bambu Huts Haad Yuan|ChIJR_9cCSL9VDAR9nBeNk6I0nI")]),
   ("Sabaii Bay", "Baan Tai", "A chilled beach club by day that turns into a party on Friday nights, from sunset into the night.", [("", "Sabaii Bay Beach Club Koh Phangan|ChIJWddVqHP9VDARVxMeFzOxJfw")]),
   ("Merkaba", "Near Haad Rin", "A sunset beach club where Sundays mean Beach Bums: a full day of DJs, dancing and beach vibes.", [("", "Merkaba Sunset Beach Club Koh Phangan|ChIJfTxCRpT8VDAR6ahXeeDQ1EU")]),
  ], None),
