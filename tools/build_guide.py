@@ -326,7 +326,7 @@ PHOTO_RULES = {
     # Things to do
     "hikes": ("leave no trace", "Take your rubbish home.", "Leave the jungle and the beaches as you found them."),
     "muaythai": ("speak a little thai", "A few words go a long way.", "Sawasdee (hello), khop khun (thank you), mai pen rai (no worries). Men end with \"khrap\", women with \"kha\"."),
-    "spa": ("too strong?", "Say \"bao bao\".", "It means gently. Your therapist will happily adjust."),
+    "spa": ("too soft? too strong?", "Say \"nak nak\" or \"bao bao\".", "Nak nak means stronger, bao bao means gently. Your therapist will happily adjust."),
     # Eat & drink
     "coffee": ("small things", "Shoes off when you see them lined up.", "At the door of a shop, cafe or home, leave yours there too."),
     "world": ("ordering", "Say \"mai phet\" for not spicy.", "Thai spicy is spicier than you think, even in western kitchens."),
