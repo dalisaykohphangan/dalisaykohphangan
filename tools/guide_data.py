@@ -181,9 +181,9 @@ PARTIES = [
   ("Rasta Home", "Haad Yao", "Friday reggae nights with live bands and a DJ, in a relaxed and colourful spot.", [("", "Rasta Home Koh Phangan|ChIJw-sIdJUBVTARjS5HcshxS0g")]),
   ("Seaboard", "Haad Yao", "Wednesday is the Bizarre Bazaar: a night market with music, food and drinks that runs late into the night.", [("", "Seaboard Bungalows Koh Phangan|ChIJ6RRAWZYBVTARbxR1rnU1-ic")]),
   ("Soundgarden", "Thong Sala", "Something special right in the centre of Thong Sala: a crazy multi-level tree house with DJs late into the night, and psytrance on Thursdays.", [("", "Sound Garden Koh Phangan|ChIJ_Qxtmnn_VDARnD4UUrKNHJE")]),
- ], None),
+ ], "Party safe: wear shoes, never swim at night, keep some cash on you and book a taxi home."),
  ("ecstatic", "Ecstatic dance", "Barefoot, alcohol-free dance journeys with a DJ, ending in a sound bath. Pure joy.", [
   ("RISE at Pyramid Yoga", "Haad Yao hills", "Every Sunday from 10:30 am to 2:30 pm. Dance your heart out in the hills, then melt into a sound bath.", [("", "Pyramid Yoga Koh Phangan")]),
   ("SOULFIRE at AUM", "Maduea Wan", "Every Friday from 6 pm to 10:30 pm. A sunset-to-night dance that ends with sound healing.", [("", "AUM Sound Healing Center Koh Phangan")]),
- ], "Party safe: wear shoes, never swim at night, keep some cash on you and book a taxi home."),
+ ], None),
 ]
