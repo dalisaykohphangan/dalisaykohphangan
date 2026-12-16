@@ -3759,3 +3759,240 @@ body.page-ed.page-guide--party {
 .page-guide--party .ed-hero__photo img {
   filter: none;
 }
+
+
+/* ==========================================================================
+   Booklet look (Things to do + Eat & drink): matches the printed guest guide.
+   Cream paper, red + olive, Instrument Serif titles, DM Mono labels.
+   ========================================================================== */
+body.page-ed.page-booklet {
+  --ed-display: "Instrument Serif", Georgia, serif;
+  --ed-hand: "Nothing You Could Do", "Caveat", cursive;
+  --ed-mono: "DM Mono", ui-monospace, monospace;
+  --bk-cream: #f3ecdf;
+  --bk-red: #c8432b;
+  --bk-olive: #5d5f34;
+  --ed-ink: #1b1a16;
+  --ed-accent: var(--bk-red);
+  --ed-rule: rgba(27, 26, 22, 0.22);
+  background-color: var(--bk-cream);
+  background-image: none;
+  color: var(--ed-ink);
+}
+
+.page-booklet main {
+  font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 300;
+  color: var(--ed-ink);
+}
+
+.page-booklet main b,
+.page-booklet main strong { font-weight: 500; }
+
+/* Dark masthead bar stays solid over the cream page. */
+.page-booklet .site-header {
+  background: rgba(9, 23, 20, 0.96);
+  border-bottom-color: transparent;
+}
+
+/* Mono labels */
+.page-booklet .ed-meta,
+.page-booklet .ed-index a,
+.page-booklet .ed-part span,
+.page-booklet .ed-place__n,
+.page-booklet .ed-links a,
+.page-booklet .ed-switch {
+  font-family: var(--ed-mono);
+  font-weight: 400;
+}
+
+.page-booklet .ed-meta {
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  border-top: 0;
+  border-bottom: 1px solid var(--ed-ink);
+  color: var(--bk-olive);
+}
+
+.page-booklet .ed-meta span:first-child { color: var(--bk-red); }
+
+/* Hero: big red serif title above a clean, full-colour photo. */
+.page-booklet .ed-title {
+  --size: clamp(4.5rem, 15vw, 12.5rem);
+  font-weight: 400;
+  line-height: 0.82;
+  letter-spacing: -0.02em !important;
+  text-transform: none;
+  color: var(--bk-red);
+}
+
+.page-booklet .ed-title em {
+  font-style: italic;
+  color: var(--ed-ink);
+}
+
+.page-booklet .ed-hero__stage .ed-title {
+  padding-left: 0;
+  text-shadow: none;
+}
+
+.page-booklet .ed-hero__photo {
+  margin-top: clamp(1rem, 2.5vw, 2rem);
+  aspect-ratio: 21 / 9;
+}
+
+@media (max-width: 600px) {
+  .page-booklet .ed-hero__photo { aspect-ratio: 4 / 3; margin-top: 1rem; }
+}
+
+.page-booklet .ed-hero__photo img { filter: none; }
+.page-booklet .ed-hero__photo::before,
+.page-booklet .ed-hero__photo::after { display: none; }
+
+.page-booklet .ed-lede {
+  font-family: var(--ed-display);
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  line-height: 1.3;
+  color: var(--ed-ink);
+  padding-left: 1.1rem;
+  border-left: 3px solid var(--bk-red);
+}
+
+.page-booklet .ed-scribble {
+  font-weight: 400;
+  font-size: clamp(1.3rem, 2.2vw, 1.8rem);
+  color: var(--bk-red);
+  transform: rotate(-5deg);
+}
+
+.page-booklet .ed-switch {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em !important;
+  border-bottom-width: 1px;
+  color: var(--bk-red);
+}
+
+.page-booklet .ed-index { border-top-color: var(--ed-ink); }
+
+.page-booklet .ed-index a {
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  color: var(--ed-ink);
+}
+
+.page-booklet .ed-index a span { color: var(--bk-red); }
+
+.page-booklet .ed-part span {
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
+  color: var(--bk-olive);
+  border-top: 1px solid var(--ed-ink);
+  border-bottom: 1px solid var(--ed-ink);
+}
+
+/* Sections: thin black rule, small red mono number, serif title. */
+.page-booklet .ed-sec__head {
+  align-items: baseline;
+  padding-top: 0.9rem;
+  padding-bottom: 1rem;
+  border-top: 2px solid var(--ed-ink);
+  border-bottom: 1px solid var(--ed-rule);
+}
+
+.page-booklet .ed-num {
+  font-family: var(--ed-mono);
+  font-size: 0.85rem;
+  line-height: 1;
+  color: var(--bk-red);
+  -webkit-text-stroke: 0;
+}
+
+.page-booklet .ed-sec__title {
+  font-weight: 400;
+  font-size: clamp(2.6rem, 6.5vw, 5.2rem);
+  line-height: 0.95;
+  letter-spacing: -0.015em !important;
+  text-transform: none;
+  padding-right: 0;
+}
+
+.page-booklet .ed-sec__sticker { display: none; }
+
+.page-booklet .ed-sec__intro {
+  font-style: italic;
+  color: rgba(27, 26, 22, 0.72);
+}
+
+/* Places */
+.page-booklet .ed-place {
+  border-bottom: 0;
+  border-top: 1px solid var(--ed-rule);
+}
+
+.page-booklet .ed-place__n {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--bk-red);
+  opacity: 1;
+}
+
+.page-booklet .ed-place__name {
+  font-weight: 400;
+  font-size: clamp(1.55rem, 2.2vw, 1.9rem);
+  line-height: 1;
+  letter-spacing: -0.005em !important;
+  text-transform: none;
+}
+
+.page-booklet .ed-place__where {
+  font-family: var(--ed-mono);
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bk-olive);
+  transform: none;
+  margin-top: 0.4rem;
+}
+
+.page-booklet .ed-place p {
+  font-weight: 400;
+  color: rgba(27, 26, 22, 0.86);
+}
+
+.page-booklet .ed-links a {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--bk-red);
+  border-bottom-width: 1px;
+}
+
+.page-booklet .ed-sec > .wrap > .ed-scribble { color: var(--bk-olive); }
+
+/* Photos: no tilt, no tape, no grain; just clean colour photos. */
+.page-booklet .ed-collage__photo { transform: none !important; box-shadow: none; }
+.page-booklet .ed-collage__photo::before { display: none; }
+.page-booklet .ed-collage__photo img { filter: none; }
+
+/* Buttons + closing CTA */
+.page-booklet main .btn {
+  background: var(--bk-red);
+  border-color: var(--bk-red);
+  color: var(--bk-cream);
+}
+
+.page-booklet main .btn:hover {
+  background: #a8361f;
+  border-color: #a8361f;
+}
+
+.page-booklet .ed-cta {
+  border-top: 2px solid var(--ed-ink);
+}
+
+.page-booklet .ed-cta__title {
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: -0.015em !important;
+  color: var(--bk-red);
+}

@@ -166,6 +166,11 @@ def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
     if own:
         html = html.replace(own, own.replace("<a ", '<a aria-current="page" ', 1), 1)
     extra = " page-ed" if editorial else ""
+    if filename in ("todo.html", "food.html"):
+        # Booklet look (same as the printed guest guide): cream paper, red + olive, serif titles.
+        extra += " page-booklet"
+        html = html.replace("&display=swap", "&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500"
+                            "&family=Archivo:wght@300;400;500&family=Nothing+You+Could+Do&display=swap", 1)
     html = re.sub(r"<body[^>]*>", f'<body class="page-guide{extra} {body_class}">', html, count=1)
     open(os.path.join(REPO, filename), "w", encoding="utf-8").write(html)
 
