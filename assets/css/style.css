@@ -4053,7 +4053,8 @@ body.page-ed.page-booklet {
 }
 
 .page-booklet .ed-band img[src*="muaythai-gym"] {
-  object-position: 50% 36%;
+  aspect-ratio: 3 / 2;
+  object-position: 50% 52%;
 }
 
 /* Mixed photo sizes between sections. */
@@ -4090,4 +4091,20 @@ body.page-ed.page-booklet {
   .page-booklet .ed-band--inset-right .ed-band__frame,
   .page-booklet .ed-band--inset-left .ed-band__frame { width: 100%; }
   .page-booklet .ed-band--bleed img { aspect-ratio: 4 / 3; }
+}
+
+/* Tighter crops (user): massage stones and the waterfall. */
+.page-booklet .ed-band img[src*="massage-stones"] {
+  aspect-ratio: 2 / 1;
+  object-position: 50% 30%;
+}
+
+.page-booklet .ed-band img[src*="jungle-waterfall"] {
+  aspect-ratio: 21 / 8;
+  object-position: 50% 40%;
+}
+
+@media (max-width: 760px) {
+  .page-booklet .ed-band img[src*="massage-stones"],
+  .page-booklet .ed-band img[src*="jungle-waterfall"] { aspect-ratio: 16 / 9; }
 }
