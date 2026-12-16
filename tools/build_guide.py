@@ -329,7 +329,7 @@ RULES = {
              "7-Eleven and supermarkets can't sell it between midnight and 11:00, or at all on Buddhist holidays and election days. "
              "Buddhist holidays often fall around the moon parties."),
     "jungle": ("every ride", "Helmet on, and never drink and ride.",
-               "It's the law and the police check every day, especially around parties. Take a taxi to and from the party."),
+               "It's the law and the police check every day, especially around parties."),
 }
 
 # Short rules pinned on the section photos (booklet pages).
