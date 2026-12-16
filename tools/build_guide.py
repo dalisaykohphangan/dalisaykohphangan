@@ -173,7 +173,7 @@ def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
     if filename in BOOKLET_PAGES:
         # Booklet look (same as the printed guest guide): cream paper, red + olive, serif titles.
         extra += " page-booklet"
-        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet6"', 1)
+        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet7"', 1)
         html = html.replace("&display=swap", "&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500"
                             "&family=Archivo:wght@300;400;500&family=Nothing+You+Could+Do&display=swap", 1)
     html = re.sub(r"<body[^>]*>", f'<body class="page-guide{extra} {body_class}">', html, count=1)

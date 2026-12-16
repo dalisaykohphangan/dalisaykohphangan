@@ -4179,3 +4179,14 @@ body.page-ed.page-booklet {
   }
   .ed-rentals__links { margin-top: 0.35rem; }
 }
+
+/* Things to do wears the booklet's olive green; Eat & drink keeps the red. */
+body.page-booklet.page-guide--todo {
+  --bk-red: #5d5f34;
+  --ed-accent: #5d5f34;
+}
+
+.page-booklet.page-guide--todo main .btn:hover {
+  background: #474927;
+  border-color: #474927;
+}
