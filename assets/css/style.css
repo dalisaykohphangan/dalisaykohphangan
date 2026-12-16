@@ -4005,25 +4005,49 @@ body.page-ed.page-booklet {
   margin: clamp(3rem, 6vw, 5rem) 0 0;
 }
 
+.page-booklet .ed-band__frame {
+  position: relative;
+}
+
 .page-booklet .ed-band img {
   display: block;
   width: 100%;
-  aspect-ratio: 21 / 8;
+  aspect-ratio: 2 / 1;
   object-fit: cover;
 }
 
 @media (max-width: 600px) {
-  .page-booklet .ed-band img { aspect-ratio: 3 / 2; }
+  .page-booklet .ed-band img { aspect-ratio: 4 / 3; }
+}
+
+/* Handwritten note on the photo, cream on a soft dark fade. */
+.page-booklet .ed-band__frame:has(.ed-band__note)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(20, 15, 10, 0.62), rgba(20, 15, 10, 0) 55%);
+  pointer-events: none;
+}
+
+.page-booklet .ed-band__note {
+  position: absolute;
+  z-index: 1;
+  left: clamp(1.2rem, 3.5vw, 3rem);
+  bottom: clamp(1.2rem, 3.5vw, 2.8rem);
+  max-width: min(34rem, 80%);
+  margin: 0;
+  font-family: var(--ed-hand);
+  font-size: clamp(1.25rem, 2.4vw, 2rem);
+  line-height: 1.3;
+  color: var(--bk-cream);
+  transform: rotate(-3deg);
+  transform-origin: left bottom;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
 }
 
 .page-booklet .ed-band + .ed-sec { padding-top: clamp(2rem, 4vw, 3rem); }
 
 /* Yoga photo: a little taller so the whole person (head to mat) fits the frame. */
 .page-booklet .ed-band img[src*="yoga-deck"] {
-  aspect-ratio: 2 / 1;
   object-position: 50% 38%;
-}
-
-@media (max-width: 600px) {
-  .page-booklet .ed-band img[src*="yoga-deck"] { aspect-ratio: 3 / 2; }
 }

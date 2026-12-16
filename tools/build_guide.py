@@ -254,8 +254,11 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
         for g in gs:
             if bands and g[0] in bands:
                 src, alt = bands[g[0]]
-                main += (f'<figure class="ed-band"><div class="wrap"><img src="{src}" alt="{alt}" '
-                         f'loading="lazy" decoding="async"></div></figure>\n\n')
+                # The section's handwritten note goes on its photo instead of under the list.
+                note = f'<p class="ed-band__note">{g[4]}</p>' if g[4] else ""
+                main += (f'<figure class="ed-band"><div class="wrap"><div class="ed-band__frame"><img src="{src}" alt="{alt}" '
+                         f'loading="lazy" decoding="async">{note}</div></div></figure>\n\n')
+                g = tuple(g[:4]) + ("",) + tuple(g[5:])
             main += ed_section(n, *g, photos=(photos or {}).get(g[0]))
             n += 1
     main += f"""<section class="ed-cta">
