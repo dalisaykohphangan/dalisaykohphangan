@@ -1520,9 +1520,6 @@ html[lang="th"] li {
   display: grid;
   grid-template-columns: 1.25fr 1fr 1fr;
   grid-template-rows: repeat(2, clamp(200px, 24vw, 360px));
-  /* Photos 6-10 make a second block below, mirrored (big photo on the right). */
-  grid-auto-rows: clamp(200px, 24vw, 360px);
-  grid-auto-flow: row dense;
   gap: clamp(0.6rem, 1.2vw, 1rem);
   margin-bottom: clamp(2.5rem, 5vw, 4rem);
 }
@@ -1552,9 +1549,10 @@ html[lang="th"] li {
   grid-row: span 2;
 }
 
-.bungalow__gallery button:nth-child(6) {
-  grid-column: 3;
-  grid-row: 3 / span 2;
+/* Photos 6+ stay out of the grid (same 5-photo layout) but are in the
+   full-screen viewer, so tapping any photo lets guests browse them all. */
+.bungalow__gallery button:nth-child(n + 6) {
+  display: none;
 }
 
 .bungalow__gallery .more {
@@ -1573,8 +1571,7 @@ html[lang="th"] li {
 @media (max-width: 760px) {
   .bungalow__gallery {
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 340px;
-    grid-auto-rows: 180px;
+    grid-template-rows: 340px 180px 180px;
   }
 
   .bungalow__gallery button:first-child {
@@ -1582,11 +1579,8 @@ html[lang="th"] li {
     grid-row: auto;
   }
 
-  /* Phones: photo 6 is a second wide one, the rest stay in pairs. */
-  .bungalow__gallery button:nth-child(6) {
-    grid-column: 1 / -1;
-    grid-row: auto;
-    height: 260px;
+  .bungalow__gallery button:nth-child(n + 6) {
+    display: none;
   }
 }
 
