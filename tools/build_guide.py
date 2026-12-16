@@ -323,7 +323,7 @@ PHOTO_RULES = {
     # Things to do
     "hikes": ("leave no trace", "Take your rubbish home.", "Leave the jungle and the beaches as you found them."),
     "boats": ("reef friendly", "Never stand on coral.", "Reef-safe sunscreen only, and look with your eyes, not your feet."),
-    "muaythai": ("in the gym", "Wai your trainer.", "Hands together and a small bow at the start and end of class."),
+    "muaythai": ("speak a little thai", "A few words go a long way.", "Sawasdee (hello), khop khun (thank you), mai pen rai (no worries). Men end with \"khrap\", women with \"kha\"."),
     "yoga": ("in the shala", "Quiet voices, phones on silent.", "Arrive a few minutes early and leave your shoes at the door."),
     "spa": ("too strong?", "Say \"bao bao\".", "It means gently. Your therapist will happily adjust."),
     # Eat & drink
