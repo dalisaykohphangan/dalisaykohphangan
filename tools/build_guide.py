@@ -173,7 +173,7 @@ def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
     if filename in BOOKLET_PAGES:
         # Booklet look (same as the printed guest guide): cream paper, red + olive, serif titles.
         extra += " page-booklet"
-        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet5"', 1)
+        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet6"', 1)
         html = html.replace("&display=swap", "&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500"
                             "&family=Archivo:wght@300;400;500&family=Nothing+You+Could+Do&display=swap", 1)
     html = re.sub(r"<body[^>]*>", f'<body class="page-guide{extra} {body_class}">', html, count=1)
@@ -273,7 +273,7 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
   <div class="wrap">
     <p class="ed-scribble">need a hand?</p>
     <h2 class="ed-cta__title">{cta[0]}</h2>
-    <p class="ed-lede">{cta[1]}</p>
+    {cta[1] if cta[1].startswith("<") else '<p class="ed-lede">' + cta[1] + '</p>'}
     <a class="btn" href="https://wa.me/66616970716" target="_blank" rel="noopener">Message us on WhatsApp</a>
   </div>
 </section>
@@ -311,13 +311,15 @@ ed_page("todo.html", "page-guide--todo",
         ("food.html", "Eat &amp; drink"),
         [("Explore the island", EXPLORE), ("Stay active &amp; unwind", WELL)],
         ("Need help getting around?",
-         'Rent a scooter from Mena, just down the road from Dalisay: '
-         '<a href="tel:+66827567582">082 756 7582</a> · '
-         '<a href="https://www.google.com/maps/search/?api=1&amp;query=Mena+motorbike+for+rent+Koh+Phangan&amp;query_place_id=ChIJia5OnSr_VDARWD6SvJwPCjQ" target="_blank" rel="noopener">Map ↗</a>. '
-         'Or try Sangloy Bike &amp; Car Rental on the Hin Kong beach road: '
-         '<a href="tel:+66928241101">092 824 1101</a> · '
-         '<a href="https://www.google.com/maps/search/?api=1&amp;query=9.74819,99.97552" target="_blank" rel="noopener">Map ↗</a>. '
-         "We'll also help you plan your days, arrange boat trips and diving, and point you to the right trail."),
+         '<ul class="ed-rentals">'
+         '<li><span class="ed-rentals__name">Mena</span><span class="ed-rentals__where">Scooters · just down the road from Dalisay</span>'
+         '<span class="ed-rentals__links"><a href="tel:+66827567582">082 756 7582</a> · '
+         '<a href="https://www.google.com/maps/search/?api=1&amp;query=Mena+motorbike+for+rent+Koh+Phangan&amp;query_place_id=ChIJia5OnSr_VDARWD6SvJwPCjQ" target="_blank" rel="noopener">Map ↗</a></span></li>'
+         '<li><span class="ed-rentals__name">Sangloy Bike &amp; Car Rental</span><span class="ed-rentals__where">Scooters &amp; cars · Hin Kong beach road</span>'
+         '<span class="ed-rentals__links"><a href="tel:+66928241101">092 824 1101</a> · '
+         '<a href="https://www.google.com/maps/search/?api=1&amp;query=9.74819,99.97552" target="_blank" rel="noopener">Map ↗</a></span></li>'
+         '</ul>'
+         '<p class="ed-cta__note">We\'ll also help you plan your days, arrange boat trips and diving, and point you to the right trail.</p>'),
         "Things to Do — Dalisay Koh Phangan",
         "Dalisay's guide to things to do on Koh Phangan: beaches, hikes, waterfalls, boat trips, gyms, yoga and spas.",
         bands=BANDS)
