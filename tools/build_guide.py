@@ -314,8 +314,6 @@ RULES = {
     "beaches": ("please!", "Dress respectfully off the beach.",
                 "Gents, shirts on. Ladies, swimwear and revealing outfits are for the beach. In shops, cafes, restaurants and the supermarket, covering up is a sign of respect here. "
                 "Visiting a temple? Shoulders and knees covered, and shoes off at the door."),
-    "boats": ("reef friendly", "Never stand on coral.",
-              "Reef-safe sunscreen only, and look with your eyes, not your feet."),
     # Eat & drink
     "thai": ("speak a little thai", "Order like a local.",
              "Phet (spicy), mai phet (not spicy), phet nit noi (a little spicy), khem (salty), wan (sweet), "
@@ -336,6 +334,7 @@ RULES = {
 PHOTO_RULES = {
     # Things to do
     "hikes": ("leave no trace", "Take your rubbish home.", "Leave the jungle and the beaches as you found them."),
+    "fitness": ("reef friendly", "Never stand on coral.", "Reef-safe sunscreen only, and look with your eyes, not your feet."),
     "muaythai": ("speak a little thai", "A few words go a long way.", "Sawasdee (hello), khop khun (thank you), mai pen rai (no worries). Men end with \"khrap\", women with \"kha\"."),
     "spa": ("too soft? too strong?", "Say \"nak nak\" or \"bao bao\".", "Nak nak means stronger, bao bao means gently. Your therapist will happily adjust."),
     # Eat & drink
