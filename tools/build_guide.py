@@ -315,6 +315,8 @@ RULES = {
              "mai wan (not sweet) and glap baan (take away)."),
     "markets": ("bring cash", "Small notes, please.",
                 "Most stalls don't take cards, and 1,000 baht notes are hard to change."),
+    "world": ("a little goes a long way", "Tipping is appreciated.",
+              "Staff work hard here. Rounding up the bill or leaving 20 to 50 baht makes a real difference."),
     # Party nights
     "moon": ("plan ahead", "Alcohol is sold 11:00 to midnight.",
              "And none at all on Buddhist holidays, which often fall around the moon parties. Check the date before a big night."),
