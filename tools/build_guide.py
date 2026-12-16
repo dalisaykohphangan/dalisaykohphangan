@@ -145,7 +145,7 @@ def page(filename, body_class, eyebrow, title_html, intro, other, groups, cta, m
 
 
 # Pages with the booklet look (live). Eat & drink joins when the user says publish.
-BOOKLET_PAGES = ("todo.html",)
+BOOKLET_PAGES = ("todo.html", "food.html")
 
 
 def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
