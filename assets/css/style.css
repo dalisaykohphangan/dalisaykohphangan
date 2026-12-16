@@ -4053,8 +4053,7 @@ body.page-ed.page-booklet {
 }
 
 .page-booklet .ed-band img[src*="muaythai-gym"] {
-  aspect-ratio: 3 / 2;
-  object-position: 50% 52%;
+  object-position: 50% 48%;
 }
 
 /* Mixed photo sizes between sections. */
