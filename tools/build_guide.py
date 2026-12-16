@@ -145,7 +145,7 @@ def page(filename, body_class, eyebrow, title_html, intro, other, groups, cta, m
 
 
 # Pages with the booklet look (live). Eat & drink joins when the user says publish.
-BOOKLET_PAGES = ("todo.html", "food.html")
+BOOKLET_PAGES = ("todo.html", "food.html", "parties.html")
 
 
 def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
@@ -171,7 +171,7 @@ def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
         html = html.replace(own, own.replace("<a ", '<a aria-current="page" ', 1), 1)
     extra = " page-ed" if editorial else ""
     if editorial:
-        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet9"', 1)
+        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet10"', 1)
     if filename in BOOKLET_PAGES:
         # Booklet look (same as the printed guest guide): cream paper, red + olive, serif titles.
         extra += " page-booklet"
@@ -211,7 +211,7 @@ def ed_place(i, name, where, desc, links):
 def ed_section(num, gid, title, intro, items, note, photos=None):
     """A numbered section. With photos, the places sit in one column beside a
     messy two-photo collage that alternates left and right (parties page)."""
-    art = "" if photos else f'      {sticker(ILL[gid], "ed-sec__sticker", TILT[num % len(TILT)])}\n'
+    art = "" if photos or gid not in ILL else f'      {sticker(ILL[gid], "ed-sec__sticker", TILT[num % len(TILT)])}\n'
     places = f'<ol class="ed-list">' + "".join(ed_place(i + 1, *it) for i, it in enumerate(items)) + '</ol>'
     if photos:
         side = "left" if num % 2 else "right"
@@ -265,7 +265,11 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
                 # The section's handwritten note goes on its photo instead of under the list.
                 note = f'<p class="ed-band__note">{g[4]}</p>' if g[4] else ""
                 if g[0] in PHOTO_RULES:
-                    note += f'<p class="ed-band__rule"><span>Island rule</span>{PHOTO_RULES[g[0]]}</p>'
+                    nr += 1
+                    scrib, head, text = PHOTO_RULES[g[0]]
+                    note += (f'<div class="ed-band__rule"><p class="ed-rule__kicker"><span>Island rule {nr:02d}</span>'
+                             f'<span class="ed-scribble">{scrib}</span></p><p class="ed-rule__head">{head}</p>'
+                             f'<p class="ed-rule__text">{text}</p></div>')
                 size = BAND_SIZES[nb % len(BAND_SIZES)]
                 nb += 1
                 main += (f'<figure class="ed-band ed-band--{size}"><div class="wrap"><div class="ed-band__frame"><img src="{src}" alt="{alt}" '
@@ -296,40 +300,40 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
 # Island rules, shown after these sections: (handwritten note, headline, text).
 RULES = {
     # Things to do
-    "beaches": ("please!", "Swimwear stays on the beach.",
-                "Bikinis, swim shorts and bare chests are for the sand. Put a top and shorts on before you walk into a shop, cafe or 7-Eleven."),
+    "beaches": ("please!", "Dress respectfully off the beach.",
+                "Gents, shirts on. Ladies, swimwear and revealing outfits are for the beach. In shops, cafes, restaurants and the supermarket, covering up is a sign of respect here."),
     "hikes": ("temples too", "Cover up for temples.",
               "Shoulders and knees covered, shoes off at the door, and never point your feet at a Buddha image."),
     "boats": ("every ride", "Helmet on, always.",
               "It's the law, the police check every day, and it could save your life. Never drink and ride."),
-    "fitness": ("gents", "Shirts on in town.",
-                "Going from the gym or the beach to a shop or restaurant? Shirt on, please. Bare chests are for the beach only."),
     # Eat & drink
-    "thai": ("gents", "Shirts on for dinner.",
-             "Men, please wear a shirt in restaurants, cafes and shops. Bare chests are for the beach, not the dinner table."),
-    "markets": ("please!", "Dress for town, not the beach.",
-                "Revealing clothing and swimwear belong on the beach, not in the supermarket, the market or a restaurant. "
-                "Locals find it disrespectful, so cover up when you leave the sand."),
-    "bars": ("small things", "Shoes off when you see them lined up.",
-             "If there are shoes at the door of a shop, cafe or home, leave yours there too. And always smile: a calm voice gets you much further than a loud one."),
+    "thai": ("please!", "Dress respectfully off the beach.",
+                "Gents, shirts on. Ladies, swimwear and revealing outfits are for the beach. In shops, cafes, restaurants and the supermarket, covering up is a sign of respect here."),
+    "markets": ("bring cash", "Small notes, please.",
+                "Most stalls don't take cards, and 1,000 baht notes are hard to change."),
     # Party nights
-    "moon": ("after the party", "Party outfits are for the party.",
-             "On the way home, cover up again: shirts on and nothing too revealing in shops, the 7-Eleven or the taxi."),
+    "moon": ("after the party", "Cover up on the way home.",
+             "Party outfits are for the party. Gents, shirts on, and ladies, cover up in shops, the 7-Eleven and taxis."),
     "jungle": ("every ride", "Never drink and ride.",
                "Take a taxi to and from the party. Roads are dark and steep, and the police check helmets and alcohol."),
 }
 
 # Short rules pinned on the section photos (booklet pages).
 PHOTO_RULES = {
-    "hikes": "Take your rubbish home. Leave the jungle as you found it.",
-    "boats": "Reef-safe sunscreen only, and never stand on coral.",
-    "muaythai": "Leaving the gym? Shirt back on before you hit the shops.",
-    "yoga": "Quiet voices and phones on silent in the shala.",
-    "spa": "Cover up between the spa and the street, robes stay inside.",
-    "padel": "Shirts on off the court, gents.",
-    "coffee": "No bikinis at breakfast: dress for town.",
-    "world": "Shirts on at the table, gents. It's a restaurant, not the beach.",
-    "bars": "Shirts on at the bar too, and a taxi home if you've been drinking.",
+    # Things to do
+    "hikes": ("leave no trace", "Take your rubbish home.", "Leave the jungle and the beaches as you found them."),
+    "boats": ("reef friendly", "Never stand on coral.", "Reef-safe sunscreen only, and look with your eyes, not your feet."),
+    "muaythai": ("in the gym", "Wai your trainer.", "Hands together and a small bow at the start and end of class."),
+    "yoga": ("in the shala", "Quiet voices, phones on silent.", "Arrive a few minutes early and leave your shoes at the door."),
+    "spa": ("too strong?", "Say \"bao bao\".", "It means gently. Your therapist will happily adjust."),
+    # Eat & drink
+    "coffee": ("small things", "Shoes off when you see them lined up.", "At the door of a shop, cafe or home, leave yours there too."),
+    "world": ("ordering", "Say \"mai phet\" for not spicy.", "Thai spicy is spicier than you think, even in western kitchens."),
+    "bars": ("after sunset", "Take a taxi home.", "If you've been drinking, leave the scooter for the morning."),
+    # Party nights
+    "beach": ("look after each other", "Bring water, keep your friends close.", "Never swim at night, and keep your phone and cash zipped away."),
+    "local": ("neighbours", "Keep the noise down after.", "People live here, and many are up early."),
+    "ecstatic": ("on the dance floor", "Ask before you take photos.", "Phones away, and give everyone their space."),
 }
 
 # Every photo spans the page: alternately edge to edge and full content width.
@@ -436,12 +440,11 @@ if BUILD_PARTIES:
          '<a href="tel:+66922709987">092 270 9987</a>.'),
         "Party Nights — Dalisay Koh Phangan",
         "Dalisay's guide to Koh Phangan parties: Full Moon, Half Moon, jungle clubs, beach sessions and nights close to Dalisay.",
-        photos={
-            "moon": [(P + "smoke-crowd.jpg", "Hands in the air under green smoke and blue light"), (P + "uv-hands.jpg", "Hands glowing with green UV paint")],
-            "jungle": [(P + "stage.jpg", "A crowd in front of a stage lit in green and purple"), (P + "decks.jpg", "A DJ mixer glowing in the dark")],
-            "beach": [(P + "palm-sunset.jpg", "Palm trees against a pink and purple sunset over the sea"), (P + "dj-sunset.jpg", "A DJ's hands on the decks against a sunset sky")],
-            "local": [(P + "disco-balls.jpg", "Red disco balls"), (P + "crowd-red.jpg", "A crowd with hands in the air under red stage lights")],
-            "ecstatic": [(P + "ecstatic-group.jpg", "Dancers reaching up together in blue and green light"), (P + "ecstatic-dancer.jpg", "A dancer lost in the music, blurred by movement in blue and red light")],
+        bands={
+            "jungle": (P + "stage.jpg", "A crowd in front of a stage lit in green and purple"),
+            "beach": (P + "palm-sunset.jpg", "Palm trees against a pink and purple sunset over the sea"),
+            "local": (P + "crowd-red.jpg", "A crowd with hands in the air under red stage lights"),
+            "ecstatic": (P + "ecstatic-group.jpg", "Dancers reaching up together in blue and green light"),
         })
 
 # Emergency & things to know page: parked for now (user: "save it for future use").

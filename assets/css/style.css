@@ -4232,40 +4232,102 @@ body.page-ed.page-booklet {
   line-height: 1.35;
 }
 
-/* A short island rule pinned on a photo, like a note card. */
+/* Island rule on a photo: same parts as the rule strips, in cream over a soft shade. */
+.page-booklet .ed-band__frame:has(.ed-band__rule)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(ellipse at 85% 15%, rgba(20, 15, 10, 0.72), rgba(20, 15, 10, 0.35) 45%, rgba(20, 15, 10, 0) 75%);
+  pointer-events: none;
+}
+
 .page-booklet .ed-band__rule {
   position: absolute;
-  top: clamp(0.8rem, 2.5vw, 1.8rem);
-  right: clamp(0.8rem, 2.5vw, 1.8rem);
+  top: clamp(1rem, 3vw, 2.2rem);
+  right: clamp(1rem, 3vw, 2.4rem);
   z-index: 2;
-  max-width: min(19rem, 70%);
-  margin: 0;
-  padding: 0.75rem 0.95rem 0.85rem;
-  background: var(--bk-cream, #f3ecdf);
-  color: var(--ed-ink, #1b1a16);
-  font-family: var(--ed-display);
-  font-size: clamp(1rem, 1.5vw, 1.2rem);
-  line-height: 1.25;
-  box-shadow: 0 6px 18px rgba(20, 15, 10, 0.25);
-  transform: rotate(1.5deg);
+  max-width: min(30rem, 55%);
+  text-align: right;
+  color: #f6efe2;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.4);
 }
 
-.page-booklet .ed-band__rule span {
-  display: block;
-  margin-bottom: 0.3rem;
-  font-family: "DM Mono", ui-monospace, monospace;
-  font-size: 0.66rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--bk-red);
+.page-booklet .ed-band--bleed .ed-band__rule { right: clamp(1.2rem, 4vw, 3rem); }
+
+.page-booklet .ed-band__rule .ed-rule__kicker {
+  justify-content: flex-end;
+  color: #f2b38f;
 }
 
-.page-booklet .ed-band--bleed .ed-band__rule {
-  right: clamp(1rem, 4vw, 3rem);
+.page-booklet .ed-band__rule .ed-rule__kicker .ed-scribble { color: #f6efe2; opacity: 0.9; }
+
+.page-booklet .ed-band__rule .ed-rule__head {
+  font-size: clamp(1.7rem, 3.6vw, 3rem);
+  color: #f6efe2;
+}
+
+.page-booklet .ed-band__rule .ed-rule__text {
+  margin: 0.5rem 0 0 auto;
+  max-width: 24rem;
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+}
+
+/* On phones the photo is too small to hold it: the rule sits under the photo like a strip. */
+@media (max-width: 700px) {
+  .page-booklet .ed-band__frame:has(.ed-band__rule)::before { display: none; }
+  .page-booklet .ed-band__rule {
+    position: static;
+    max-width: none;
+    padding: 1rem 1.1rem 0;
+    text-align: center;
+    color: var(--ed-ink);
+    text-shadow: none;
+  }
+  .page-booklet .ed-band__rule .ed-rule__kicker { justify-content: center; color: var(--bk-red); }
+  .page-booklet .ed-band__rule .ed-rule__kicker .ed-scribble { color: var(--ed-ink); }
+  .page-booklet .ed-band__rule .ed-rule__head { color: var(--bk-red); }
+  .page-booklet .ed-band__rule .ed-rule__text { margin: 0.5rem auto 0; }
 }
 
 /* Party nights (dark page): rules in the party colours. */
 .page-guide--party .ed-rule .wrap {
   border-top-color: currentColor;
   border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Party nights uses the booklet layout but keeps its own dark colours, pink and Barlow type. */
+body.page-ed.page-booklet.page-guide--party {
+  --ed-display: "Barlow Condensed", "Barlow", "Helvetica Neue", Arial, sans-serif;
+  --ed-hand: "Caveat", "Segoe Print", cursive;
+  --bk-cream: #091714;
+  --bk-red: #ff5fae;
+  --bk-olive: rgba(236, 231, 218, 0.7);
+  --ed-ink: #ece7da;
+  --ed-accent: #ff5fae;
+  --ed-rule: rgba(236, 231, 218, 0.22);
+  background-color: #091714;
+}
+
+.page-booklet.page-guide--party main { font-weight: 400; }
+
+.page-booklet.page-guide--party .ed-title,
+.page-booklet.page-guide--party .ed-sec__title,
+.page-booklet.page-guide--party .ed-cta__title,
+.page-booklet.page-guide--party .ed-place__name,
+.page-booklet.page-guide--party .ed-rule__head {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.005em !important;
+}
+
+.page-booklet.page-guide--party .ed-title { text-shadow: 0 0 30px rgba(255, 95, 174, 0.35); }
+.page-booklet.page-guide--party .ed-place p,
+.page-booklet.page-guide--party .ed-sec__intro { color: rgba(236, 231, 218, 0.82); }
+.page-booklet.page-guide--party main .btn { color: #091714; }
+.page-booklet.page-guide--party main .btn:hover { background: #e04893; border-color: #e04893; }
+.page-booklet.page-guide--party .ed-band__rule .ed-rule__kicker { color: #ff9fcf; }
+.page-booklet.page-guide--party .ed-hero__photo {
+  -webkit-mask-image: none;
+  mask-image: none;
 }
