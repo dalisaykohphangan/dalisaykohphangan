@@ -171,7 +171,7 @@ def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
         html = html.replace(own, own.replace("<a ", '<a aria-current="page" ', 1), 1)
     extra = " page-ed" if editorial else ""
     if editorial:
-        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet11"', 1)
+        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet12"', 1)
     if filename in BOOKLET_PAGES:
         # Booklet look (same as the printed guest guide): cream paper, red + olive, serif titles.
         extra += " page-booklet"
@@ -229,10 +229,17 @@ def ed_section(num, gid, title, intro, items, note, photos=None):
     return h + '  </div>\n</section>\n\n'
 
 
+# Party nights page: set False to keep it out of a publish while it is still a draft.
+BUILD_PARTIES = True
+
+
 def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other, parts, cta,
             meta_title, meta_desc, photos=None, bands=None):
     guides = [g for _, gs in parts for g in gs]
     count = sum(len(g[3]) for g in guides)
+    # Links to the other guide pages (all three link to each other).
+    pages = [("todo.html", "Things to do"), ("food.html", "Eat &amp; drink")] + ([("parties.html", "Party nights")] if BUILD_PARTIES else [])
+    switches = "".join(f'<a class="ed-switch" href="{h}">{t} <span aria-hidden="true">→</span></a>' for h, t in pages if h != filename)
     index = "".join(f'<a href="#{g[0]}"><span>{i + 1:02d}</span>{SHORT[g[0]]}</a>' for i, g in enumerate(guides))
     main = f"""<main id="main">
 
@@ -246,7 +253,7 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
     <div class="ed-hero__foot">
       <p class="ed-lede">{intro}</p>
       <p class="ed-scribble ed-scribble--hero">{scribble}</p>
-      <a class="ed-switch" href="{other[0]}">{other[1]} <span aria-hidden="true">→</span></a>
+      <p class="ed-switches">{switches}</p>
     </div>
     <nav class="ed-index" aria-label="On this page">{index}</nav>
   </div>
@@ -425,8 +432,6 @@ def ed_calls(num, title, intro, rows):
 """
 
 
-# Party nights page: set False to keep it out of a publish while it is still a draft.
-BUILD_PARTIES = True
 
 P = "assets/img/parties/"
 if BUILD_PARTIES:

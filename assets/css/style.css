@@ -4300,38 +4300,32 @@ body.page-ed.page-booklet {
   border-bottom-color: rgba(255, 255, 255, 0.2);
 }
 
-/* Party nights uses the booklet layout but keeps its own dark colours, pink and Barlow type. */
+/* Party nights: booklet layout and fonts, on a dark page with a muted rose accent. */
 body.page-ed.page-booklet.page-guide--party {
-  --ed-display: "Barlow Condensed", "Barlow", "Helvetica Neue", Arial, sans-serif;
-  --ed-hand: "Caveat", "Segoe Print", cursive;
-  --bk-cream: #091714;
-  --bk-red: #ff5fae;
-  --bk-olive: rgba(236, 231, 218, 0.7);
+  --bk-cream: #121614;
+  --bk-red: #d98a9e;
+  --bk-olive: rgba(236, 231, 218, 0.62);
   --ed-ink: #ece7da;
-  --ed-accent: #ff5fae;
-  --ed-rule: rgba(236, 231, 218, 0.22);
-  background-color: #091714;
+  --ed-accent: #d98a9e;
+  --ed-rule: rgba(236, 231, 218, 0.2);
+  background-color: #121614;
 }
 
-.page-booklet.page-guide--party main { font-weight: 400; }
-
-.page-booklet.page-guide--party .ed-title,
-.page-booklet.page-guide--party .ed-sec__title,
-.page-booklet.page-guide--party .ed-cta__title,
-.page-booklet.page-guide--party .ed-place__name,
-.page-booklet.page-guide--party .ed-rule__head {
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.005em !important;
-}
-
-.page-booklet.page-guide--party .ed-title { text-shadow: 0 0 30px rgba(255, 95, 174, 0.35); }
+.page-booklet.page-guide--party .ed-title { text-shadow: none; }
+.page-booklet.page-guide--party .ed-num { -webkit-text-stroke-color: transparent; }
 .page-booklet.page-guide--party .ed-place p,
-.page-booklet.page-guide--party .ed-sec__intro { color: rgba(236, 231, 218, 0.82); }
-.page-booklet.page-guide--party main .btn { color: #091714; }
-.page-booklet.page-guide--party main .btn:hover { background: #e04893; border-color: #e04893; }
-.page-booklet.page-guide--party .ed-band__frame .ed-band__rule .ed-rule__kicker { color: #ff9fcf; }
-.page-booklet.page-guide--party .ed-hero__photo {
-  -webkit-mask-image: none;
-  mask-image: none;
+.page-booklet.page-guide--party .ed-sec__intro { color: rgba(236, 231, 218, 0.8); }
+.page-booklet.page-guide--party main .btn { color: #121614; }
+.page-booklet.page-guide--party main .btn:hover { background: #c4768b; border-color: #c4768b; }
+.page-booklet.page-guide--party .ed-band__frame .ed-band__rule .ed-rule__kicker { color: #f0c2cd; }
+.page-booklet.page-guide--party .ed-band img { filter: saturate(0.75); }
+.page-booklet.page-guide--party .ed-hero__photo img { filter: saturate(0.8); }
+
+/* Hero links to the other two guide pages. */
+.ed-switches {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.6rem 1.6rem;
+  margin: 0;
 }
