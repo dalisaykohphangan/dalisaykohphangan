@@ -325,8 +325,8 @@ RULES = {
     "world": ("a little goes a long way", "Tipping is appreciated.",
               "Staff work hard here. Rounding up the bill or leaving 20 to 50 baht makes a real difference."),
     # Party nights
-    "moon": ("plan ahead", "Alcohol is sold 11:00 to midnight.",
-             "And none at all on Buddhist holidays, which often fall around the moon parties. Check the date before a big night."),
+    "moon": ("plan ahead", "Shops can't always sell alcohol.",
+             "7-Eleven and supermarkets have set hours when alcohol can't be sold, and none at all on Buddhist holidays, which often fall around the moon parties."),
     "jungle": ("every ride", "Helmet on, and never drink and ride.",
                "It's the law and the police check every day, especially around parties. Take a taxi to and from the party."),
 }
