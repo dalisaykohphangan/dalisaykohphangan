@@ -342,7 +342,6 @@ PHOTO_RULES = {
     "coffee": ("small things", "Shoes off when you see them lined up.", "At the door of a shop, cafe or home, leave yours there too."),
     "bars": ("after sunset", "Take a taxi home.", "If you've been drinking, leave the scooter for the morning."),
     # Party nights
-    "beach": ("look after each other", "Bring water, keep your friends close.", "Never swim at night, and keep your phone and cash zipped away."),
     "ecstatic": ("on the dance floor", "Ask before you take photos.", "Phones away, and give everyone their space."),
 }
 
