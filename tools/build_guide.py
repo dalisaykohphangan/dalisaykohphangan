@@ -332,7 +332,7 @@ PHOTO_RULES = {
     "bars": ("after sunset", "Take a taxi home.", "If you've been drinking, leave the scooter for the morning."),
     # Party nights
     "beach": ("look after each other", "Bring water, keep your friends close.", "Never swim at night, and keep your phone and cash zipped away."),
-    "local": ("tiptoe back in", "Quiet after 22:00.", "Our quiet hours start at 22:00. Neighbours go to bed early, so keep music and voices low."),
+    "local": ("tiptoe back in", "Quiet after 22:00.", "Neighbours go to bed early, so keep music and voices low when you come home."),
     "ecstatic": ("on the dance floor", "Ask before you take photos.", "Phones away, and give everyone their space."),
 }
 
