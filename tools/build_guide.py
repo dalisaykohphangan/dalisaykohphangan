@@ -170,10 +170,11 @@ def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
     if own:
         html = html.replace(own, own.replace("<a ", '<a aria-current="page" ', 1), 1)
     extra = " page-ed" if editorial else ""
+    if editorial:
+        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet9"', 1)
     if filename in BOOKLET_PAGES:
         # Booklet look (same as the printed guest guide): cream paper, red + olive, serif titles.
         extra += " page-booklet"
-        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet7"', 1)
         html = html.replace("&display=swap", "&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500"
                             "&family=Archivo:wght@300;400;500&family=Nothing+You+Could+Do&display=swap", 1)
     html = re.sub(r"<body[^>]*>", f'<body class="page-guide{extra} {body_class}">', html, count=1)
@@ -254,6 +255,7 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
 """
     n = 1
     nb = 0
+    nr = 0
     for part_title, gs in parts:
         if part_title:
             main += f'<div class="ed-part"><div class="wrap"><span>{part_title}</span></div></div>\n\n'
@@ -262,6 +264,8 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
                 src, alt = bands[g[0]]
                 # The section's handwritten note goes on its photo instead of under the list.
                 note = f'<p class="ed-band__note">{g[4]}</p>' if g[4] else ""
+                if g[0] in PHOTO_RULES:
+                    note += f'<p class="ed-band__rule"><span>Island rule</span>{PHOTO_RULES[g[0]]}</p>'
                 size = BAND_SIZES[nb % len(BAND_SIZES)]
                 nb += 1
                 main += (f'<figure class="ed-band ed-band--{size}"><div class="wrap"><div class="ed-band__frame"><img src="{src}" alt="{alt}" '
@@ -269,6 +273,12 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
                 g = tuple(g[:4]) + ("",) + tuple(g[5:])
             main += ed_section(n, *g, photos=(photos or {}).get(g[0]))
             n += 1
+            if g[0] in RULES:
+                nr += 1
+                scrib, head, text = RULES[g[0]]
+                main += (f'<aside class="ed-rule"><div class="wrap"><p class="ed-rule__kicker"><span>Island rule {nr:02d}</span>'
+                         f'<span class="ed-scribble">{scrib}</span></p><p class="ed-rule__head">{head}</p>'
+                         f'<p class="ed-rule__text">{text}</p></div></aside>\n\n')
     main += f"""<section class="ed-cta">
   <div class="wrap">
     <p class="ed-scribble">need a hand?</p>
@@ -282,6 +292,45 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
     write(filename, body_class, main, meta_title, meta_desc, editorial=True)
     print(f"{filename}: {count} places")
 
+
+# Island rules, shown after these sections: (handwritten note, headline, text).
+RULES = {
+    # Things to do
+    "beaches": ("please!", "Swimwear stays on the beach.",
+                "Bikinis, swim shorts and bare chests are for the sand. Put a top and shorts on before you walk into a shop, cafe or 7-Eleven."),
+    "hikes": ("temples too", "Cover up for temples.",
+              "Shoulders and knees covered, shoes off at the door, and never point your feet at a Buddha image."),
+    "boats": ("every ride", "Helmet on, always.",
+              "It's the law, the police check every day, and it could save your life. Never drink and ride."),
+    "fitness": ("gents", "Shirts on in town.",
+                "Going from the gym or the beach to a shop or restaurant? Shirt on, please. Bare chests are for the beach only."),
+    # Eat & drink
+    "thai": ("gents", "Shirts on for dinner.",
+             "Men, please wear a shirt in restaurants, cafes and shops. Bare chests are for the beach, not the dinner table."),
+    "markets": ("please!", "Dress for town, not the beach.",
+                "Revealing clothing and swimwear belong on the beach, not in the supermarket, the market or a restaurant. "
+                "Locals find it disrespectful, so cover up when you leave the sand."),
+    "bars": ("small things", "Shoes off when you see them lined up.",
+             "If there are shoes at the door of a shop, cafe or home, leave yours there too. And always smile: a calm voice gets you much further than a loud one."),
+    # Party nights
+    "moon": ("after the party", "Party outfits are for the party.",
+             "On the way home, cover up again: shirts on and nothing too revealing in shops, the 7-Eleven or the taxi."),
+    "jungle": ("every ride", "Never drink and ride.",
+               "Take a taxi to and from the party. Roads are dark and steep, and the police check helmets and alcohol."),
+}
+
+# Short rules pinned on the section photos (booklet pages).
+PHOTO_RULES = {
+    "hikes": "Take your rubbish home. Leave the jungle as you found it.",
+    "boats": "Reef-safe sunscreen only, and never stand on coral.",
+    "muaythai": "Leaving the gym? Shirt back on before you hit the shops.",
+    "yoga": "Quiet voices and phones on silent in the shala.",
+    "spa": "Cover up between the spa and the street, robes stay inside.",
+    "padel": "Shirts on off the court, gents.",
+    "coffee": "No bikinis at breakfast: dress for town.",
+    "world": "Shirts on at the table, gents. It's a restaurant, not the beach.",
+    "bars": "Shirts on at the bar too, and a taxi home if you've been drinking.",
+}
 
 # Every photo spans the page: alternately edge to edge and full content width.
 BAND_SIZES = ["bleed", "wide"]
