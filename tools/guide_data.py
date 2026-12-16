@@ -65,7 +65,7 @@ FOOD = [
  ("coffee", "Coffee, breakfast &amp; bakeries", "Specialty coffee, brunch, fresh bread and pastries.", [
   ("Young Son Cafe", "Wok Tum", "Specialty coffee and a peaceful spot to start your morning.", [("", "Young Son Cafe Koh Phangan")]),
   ("Balance Specialty Coffee", "Maduea Wan", "Specialty coffee and brunch. A nice stop while exploring the island.", [("", "Balance Specialty Coffee Koh Phangan")]),
-  ("Bubba's Coffee", "3 locations", "Specialty coffee, breakfast and brunch, with three locations around the island.", [("Thong Sala", "Bubbas Coffee Thong Sala Koh Phangan"), ("Baan Tai", "Bubbas Coffee Baan Tai Koh Phangan"), ("Haad Diao", "Bubbas Roastery Koh Phangan")]),
+  ("Bubba's Coffee", "3 locations", "Specialty coffee, breakfast and brunch, with three locations around the island.", [("Thong Sala", "Bubbas Coffee Thong Sala Koh Phangan"), ("Baan Tai", "Bubbas Coffee Baan Tai Koh Phangan"), ("Haad Yao", "Bubbas Roastery Koh Phangan")]),
   ("Cookies", "2 locations", "A relaxed spot for good coffee and a hearty breakfast.", [("Hin Kong", "Little Cookies Koh Phangan"), ("Sri Thanu", "Cookies Cafe Koh Phangan")]),
   ("Pura Vida Cafe", "2 locations", "Breakfast, brunch and coffee, with vegetarian and vegan options.", [("Hin Kong", "Pura Vida Hin Kong"), ("Haad Yao", "Pura vida cafe Koh Phangan|ChIJEeOrNcABVTAR_HVTgHXDCQs")]),
   ("Indigo Specialty Coffee &amp; Bakery", "Hin Kong", "A lovely spot for coffee, breakfast, brunch and freshly baked treats.", [("", "Indigo Specialty Coffee Bakery Koh Phangan")]),
@@ -95,7 +95,7 @@ FOOD = [
   ("Apichada Viewpoint Cafe &amp; Bar", "Baan Tai", "Enjoy a drink or a meal with sweeping views towards Koh Samui.", [("", "Apichada Viewpoint Koh Phangan")]),
   ("Apple Bar", "Haad Yao", "A hillside bar for drinks and music. Check what's on before heading over.", [("", "AppleBar HaadYao Koh Phangan")]),
   ("420 Club Phangan", "Mae Haad", "A viewpoint bar with stunning 360° views of the bay and Koh Ma.", [("", "420 Club Phangan")]),
-  ("Lazy Rock", "Haad Diao", "Tucked away behind Secret Beach.", [("", "Lazy Rock Koh Phangan")]),
+  ("Lazy Rock", "Haad Yao", "Tucked away behind Secret Beach.", [("", "Lazy Rock Koh Phangan")]),
   ("Mae Haad Tree House", "Mae Haad", "A bar and restaurant with coastal views. Combine it with a visit to Mae Haad Beach.", [("", "Mae Haad Tree House Bar Koh Phangan")]),
  ], None),
 ]
