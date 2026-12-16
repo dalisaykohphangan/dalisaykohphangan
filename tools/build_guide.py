@@ -316,6 +316,8 @@ RULES = {
     "markets": ("bring cash", "Small notes, please.",
                 "Most stalls don't take cards, and 1,000 baht notes are hard to change."),
     # Party nights
+    "moon": ("plan ahead", "Alcohol is sold 11:00 to midnight.",
+             "And none at all on Buddhist holidays, which often fall around the moon parties. Check the date before a big night."),
     "jungle": ("every ride", "Helmet on, and never drink and ride.",
                "It's the law and the police check every day, especially around parties. Take a taxi to and from the party."),
 }
