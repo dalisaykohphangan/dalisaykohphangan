@@ -279,6 +279,8 @@ BANDS = {
     "fitness": ("assets/img/guide/booklet/hike.jpg", "Aerial view of a white sand cove with turquoise water and granite boulders"),
     "muaythai": ("assets/img/guide/muaythai.jpg", "Muay Thai fighter in the ring"),
     "padel": ("assets/img/guide/booklet/padel.jpg", "Ball hitting the net on a blue padel court"),
+    "yoga": ("assets/img/guide/booklet/yoga-deck.jpg", "Meditating on a wooden deck at sunrise, jungle behind"),
+    "spa": ("assets/img/guide/booklet/massage-stones.jpg", "Hot stone massage with white flowers"),
     "thai": ("assets/img/guide/booklet/thai-food.jpg", "Thai dishes with chillies, cashews and fresh herbs"),
     "markets": ("assets/img/guide/booklet/street-food.jpg", "Grilled skewers at a night market stall"),
     "coffee": ("assets/img/guide/coffee.jpg", "Toast topped with avocado and vegetables"),
