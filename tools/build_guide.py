@@ -270,7 +270,8 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
             if bands and g[0] in bands:
                 src, alt = bands[g[0]]
                 # The section's handwritten note goes on its photo instead of under the list.
-                note = f'<p class="ed-band__note">{g[4]}</p>' if g[4] else ""
+                text = g[4] or BAND_NOTES.get(g[0], "")
+                note = f'<p class="ed-band__note">{text}</p>' if text else ""
                 if g[0] in PHOTO_RULES:
                     nr += 1
                     scrib, head, text = PHOTO_RULES[g[0]]
@@ -318,16 +319,20 @@ RULES = {
     "thai": ("speak a little thai", "Order like a local.",
              "Phet (spicy), mai phet (not spicy), phet nit noi (a little spicy), khem (salty), wan (sweet), "
              "mai wan (not sweet) and glap baan (take away)."),
-    "markets": ("bring cash", "Small notes, please.",
-                "Most stalls don't take cards, and 1,000 baht notes are hard to change."),
-    "world": ("a little goes a long way", "Tipping is appreciated.",
-              "Staff work hard here. Rounding up the bill or leaving 20 to 50 baht makes a real difference."),
     # Party nights
     "moon": ("plan ahead", "Shops can't always sell alcohol.",
              "7-Eleven and supermarkets can't sell it between midnight and 11:00, or at all on Buddhist holidays and election days. "
              "Buddhist holidays often fall around the moon parties."),
     "jungle": ("every ride", "Helmet on, and never drink and ride.",
                "It's the law and the police check every day, especially around parties."),
+}
+
+# Handwritten notes on photos for sections that have no note of their own.
+BAND_NOTES = {
+    "markets": "Bring small notes: most stalls don't take cards.",
+    "coffee": "Shoes lined up at the door? Leave yours there too.",
+    "world": "Tipping is appreciated, staff work hard here.",
+    "bars": "Been drinking? Take a taxi home and leave the scooter for the morning.",
 }
 
 # Short rules pinned on the section photos (booklet pages).
@@ -338,8 +343,6 @@ PHOTO_RULES = {
     "muaythai": ("speak a little thai", "A few words go a long way.", "Sawasdee (hello), khop khun (thank you), mai pen rai (no worries). Men end with \"khrap\", women with \"kha\"."),
     "spa": ("too soft? too strong?", "Say \"nak nak\" or \"bao bao\".", "Nak nak means stronger, bao bao means gently. Your therapist will happily adjust."),
     # Eat & drink
-    "coffee": ("small things", "Shoes off when you see them lined up.", "At the door of a shop, cafe or home, leave yours there too."),
-    "bars": ("after sunset", "Take a taxi home.", "If you've been drinking, leave the scooter for the morning."),
     # Party nights
     "ecstatic": ("on the dance floor", "Ask before you take photos.", "Phones away, and give everyone their space."),
 }
