@@ -248,6 +248,7 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
 
 """
     n = 1
+    nb = 0
     for part_title, gs in parts:
         if part_title:
             main += f'<div class="ed-part"><div class="wrap"><span>{part_title}</span></div></div>\n\n'
@@ -256,7 +257,9 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
                 src, alt = bands[g[0]]
                 # The section's handwritten note goes on its photo instead of under the list.
                 note = f'<p class="ed-band__note">{g[4]}</p>' if g[4] else ""
-                main += (f'<figure class="ed-band"><div class="wrap"><div class="ed-band__frame"><img src="{src}" alt="{alt}" '
+                size = BAND_SIZES[nb % len(BAND_SIZES)]
+                nb += 1
+                main += (f'<figure class="ed-band ed-band--{size}"><div class="wrap"><div class="ed-band__frame"><img src="{src}" alt="{alt}" '
                          f'loading="lazy" decoding="async">{note}</div></div></figure>\n\n')
                 g = tuple(g[:4]) + ("",) + tuple(g[5:])
             main += ed_section(n, *g, photos=(photos or {}).get(g[0]))
@@ -275,10 +278,13 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
     print(f"{filename}: {count} places")
 
 
+# Mix and match: edge-to-edge, standard wide, and smaller photos set to one side.
+BAND_SIZES = ["bleed", "inset-right", "wide", "inset-left", "bleed", "wide", "inset-right"]
+
 # Wide photos between the sections (booklet look); the first section follows the hero photo.
 BANDS = {
     "hikes": ("assets/img/guide/booklet/jungle-waterfall.jpg", "Waterfall falling over rocks in the jungle"),
-    "boats": ("assets/img/guide/booklet/boat.jpg", "Longtail boat on clear turquoise water"),
+    "boats": ("assets/img/guide/booklet/boat-shore.jpg", "Wooden longtail boat pulled up on the sand in warm light"),
     "fitness": ("assets/img/guide/booklet/hike.jpg", "Aerial view of a white sand cove with turquoise water and granite boulders"),
     "muaythai": ("assets/img/guide/booklet/muaythai-gym.jpg", "Two fighters sparring in a wooden Muay Thai gym"),
     "padel": ("assets/img/guide/booklet/padel-green.jpg", "Padel racket and two balls on a green court"),
@@ -303,6 +309,9 @@ ed_page("todo.html", "page-guide--todo",
          'Rent a scooter from Mena, just down the road from Dalisay: '
          '<a href="tel:+66827567582">082 756 7582</a> · '
          '<a href="https://www.google.com/maps/search/?api=1&amp;query=Mena+motorbike+for+rent+Koh+Phangan&amp;query_place_id=ChIJia5OnSr_VDARWD6SvJwPCjQ" target="_blank" rel="noopener">Map ↗</a>. '
+         'Or try Sangloy Bike &amp; Car Rental on the Hin Kong beach road: '
+         '<a href="tel:+66928241101">092 824 1101</a> · '
+         '<a href="https://www.google.com/maps/search/?api=1&amp;query=9.74819,99.97552" target="_blank" rel="noopener">Map ↗</a>. '
          "We'll also help you plan your days, arrange boat trips and diving, and point you to the right trail."),
         "Things to Do — Dalisay Koh Phangan",
         "Dalisay's guide to things to do on Koh Phangan: beaches, hikes, waterfalls, boat trips, gyms, yoga and spas.",
