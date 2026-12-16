@@ -4108,3 +4108,12 @@ body.page-ed.page-booklet {
   .page-booklet .ed-band img[src*="massage-stones"],
   .page-booklet .ed-band img[src*="jungle-waterfall"] { aspect-ratio: 16 / 9; }
 }
+
+.page-booklet .ed-band img[src*="padel-green"] {
+  aspect-ratio: 5 / 2;
+  object-position: 50% 30%;
+}
+
+@media (max-width: 760px) {
+  .page-booklet .ed-band img[src*="padel-green"] { aspect-ratio: 16 / 10; }
+}
