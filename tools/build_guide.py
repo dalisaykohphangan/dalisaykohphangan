@@ -295,10 +295,10 @@ BANDS = {
     "padel": ("assets/img/guide/booklet/padel-green.jpg", "Padel racket and two balls on a green court"),
     "yoga": ("assets/img/guide/booklet/yoga-deck.jpg", "Meditating on a wooden deck at sunrise, jungle behind"),
     "spa": ("assets/img/guide/booklet/massage-stones.jpg", "Hot stone massage with white flowers"),
-    "thai": ("assets/img/guide/booklet/thai-food.jpg", "Thai dishes with chillies, cashews and fresh herbs"),
-    "markets": ("assets/img/guide/booklet/street-food.jpg", "Grilled skewers at a night market stall"),
+    "thai": ("assets/img/guide/booklet/eat-opener.jpg", "Thai curries, salads, rice and noodles on a wooden table"),
+    "markets": ("assets/img/guide/booklet/street-food-soft.jpg", "Grilled skewers at a night market stall"),
     "coffee": ("assets/img/guide/coffee.jpg", "Toast topped with avocado and vegetables"),
-    "world": ("assets/img/guide/booklet/food-page.jpg", "Colourful dishes on a patterned tile table"),
+    "world": ("assets/img/guide/booklet/pizza-oven.jpg", "Pizza baking in a wood-fired oven"),
     "bars": ("assets/img/guide/booklet/sunset-bar.jpg", "Sun setting over the sea behind a palm tree"),
 }
 
