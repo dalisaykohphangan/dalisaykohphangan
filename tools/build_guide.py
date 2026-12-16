@@ -224,7 +224,7 @@ def ed_section(num, gid, title, intro, items, note, photos=None):
 
 
 def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other, parts, cta,
-            meta_title, meta_desc, photos=None):
+            meta_title, meta_desc, photos=None, bands=None):
     guides = [g for _, gs in parts for g in gs]
     count = sum(len(g[3]) for g in guides)
     index = "".join(f'<a href="#{g[0]}"><span>{i + 1:02d}</span>{SHORT[g[0]]}</a>' for i, g in enumerate(guides))
@@ -252,6 +252,10 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
         if part_title:
             main += f'<div class="ed-part"><div class="wrap"><span>{part_title}</span></div></div>\n\n'
         for g in gs:
+            if bands and g[0] in bands:
+                src, alt = bands[g[0]]
+                main += (f'<figure class="ed-band"><div class="wrap"><img src="{src}" alt="{alt}" '
+                         f'loading="lazy" decoding="async"></div></figure>\n\n')
             main += ed_section(n, *g, photos=(photos or {}).get(g[0]))
             n += 1
     main += f"""<section class="ed-cta">
@@ -268,6 +272,23 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
     print(f"{filename}: {count} places")
 
 
+# Wide photos between the sections (booklet look); the first section follows the hero photo.
+BANDS = {
+    "hikes": ("assets/img/guide/booklet/jungle-waterfall.jpg", "Waterfall falling over rocks in the jungle"),
+    "boats": ("assets/img/guide/booklet/boat.jpg", "Longtail boat on clear turquoise water"),
+    "fitness": ("assets/img/guide/booklet/hike.jpg", "Aerial view of a white sand cove with turquoise water and granite boulders"),
+    "muaythai": ("assets/img/guide/muaythai.jpg", "Muay Thai fighter in the ring"),
+    "padel": ("assets/img/guide/booklet/padel.jpg", "Ball hitting the net on a blue padel court"),
+    "yoga": ("assets/img/guide/booklet/yoga.jpg", "Yoga class stretching on a white sand beach"),
+    "spa": ("assets/img/guide/spa.jpg", "Foot massage"),
+    "thai": ("assets/img/guide/booklet/thai-food.jpg", "Thai dishes with chillies, cashews and fresh herbs"),
+    "markets": ("assets/img/guide/booklet/street-food.jpg", "Grilled skewers at a night market stall"),
+    "coffee": ("assets/img/guide/coffee.jpg", "Toast topped with avocado and vegetables"),
+    "world": ("assets/img/guide/booklet/food-page.jpg", "Colourful dishes on a patterned tile table"),
+    "bars": ("assets/img/guide/booklet/sunset-bar.jpg", "Sun setting over the sea behind a palm tree"),
+}
+
+
 ed_page("todo.html", "page-guide--todo",
         "Things<br>to do",
         "Our favourite beaches, hikes, boat trips and ways to stay active or unwind on Koh Phangan.",
@@ -281,7 +302,8 @@ ed_page("todo.html", "page-guide--todo",
          '<a href="https://www.google.com/maps/search/?api=1&amp;query=Mena+motorbike+for+rent+Koh+Phangan&amp;query_place_id=ChIJia5OnSr_VDARWD6SvJwPCjQ" target="_blank" rel="noopener">Map ↗</a>. '
          "We'll also help you plan your days, arrange boat trips and diving, and point you to the right trail."),
         "Things to Do — Dalisay Koh Phangan",
-        "Dalisay's guide to things to do on Koh Phangan: beaches, hikes, waterfalls, boat trips, gyms, yoga and spas.")
+        "Dalisay's guide to things to do on Koh Phangan: beaches, hikes, waterfalls, boat trips, gyms, yoga and spas.",
+        bands=BANDS)
 
 ed_page("food.html", "page-guide--food",
         "Eat &amp;<br>drink",
@@ -295,7 +317,8 @@ ed_page("food.html", "page-guide--food",
          'Staying in? <a href="https://www.phangan-delivery.com/" target="_blank" rel="noopener">Phangan Delivery ↗</a> '
          "brings food from restaurants around the island to your door."),
         "Eat & Drink — Dalisay Koh Phangan",
-        "Dalisay's favourite places to eat and drink on Koh Phangan: cafes near Hin Kong, Thai food, night markets, bakeries and sunset bars.")
+        "Dalisay's favourite places to eat and drink on Koh Phangan: cafes near Hin Kong, Thai food, night markets, bakeries and sunset bars.",
+        bands=BANDS)
 
 CALLS = [
     ("At Dalisay", "For property emergencies, voice call us any time on WhatsApp or by phone.",

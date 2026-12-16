@@ -3832,17 +3832,20 @@ body.page-ed.page-booklet {
 }
 
 .page-booklet .ed-hero__stage .ed-title {
+  z-index: 3;
   padding-left: 0;
   text-shadow: none;
 }
 
 .page-booklet .ed-hero__photo {
-  margin-top: clamp(1rem, 2.5vw, 2rem);
+  /* Like the booklet cover: the last line of the title sits over the top of the photo. */
+  z-index: 1;
+  margin-top: calc(clamp(4.5rem, 15vw, 12.5rem) * -0.38);
   aspect-ratio: 21 / 9;
 }
 
 @media (max-width: 600px) {
-  .page-booklet .ed-hero__photo { aspect-ratio: 4 / 3; margin-top: 1rem; }
+  .page-booklet .ed-hero__photo { aspect-ratio: 4 / 3; }
 }
 
 .page-booklet .ed-hero__photo img { filter: none; }
@@ -3996,3 +3999,21 @@ body.page-ed.page-booklet {
   letter-spacing: -0.015em !important;
   color: var(--bk-red);
 }
+
+/* Wide photo between sections, like the booklet's photo pages. */
+.page-booklet .ed-band {
+  margin: clamp(3rem, 6vw, 5rem) 0 0;
+}
+
+.page-booklet .ed-band img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 21 / 8;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .page-booklet .ed-band img { aspect-ratio: 3 / 2; }
+}
+
+.page-booklet .ed-band + .ed-sec { padding-top: clamp(2rem, 4vw, 3rem); }
