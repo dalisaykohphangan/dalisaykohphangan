@@ -310,8 +310,9 @@ RULES = {
     "boats": ("reef friendly", "Never stand on coral.",
               "Reef-safe sunscreen only, and look with your eyes, not your feet."),
     # Eat & drink
-    "thai": ("please!", "Dress respectfully off the beach.",
-                "Gents, shirts on. Ladies, swimwear and revealing outfits are for the beach. In shops, cafes, restaurants and the supermarket, covering up is a sign of respect here."),
+    "thai": ("speak a little thai", "Order like a local.",
+             "Phet (spicy), mai phet (not spicy), phet nit noi (a little spicy), khem (salty), wan (sweet), "
+             "mai wan (not sweet) and glap baan (take away)."),
     "markets": ("bring cash", "Small notes, please.",
                 "Most stalls don't take cards, and 1,000 baht notes are hard to change."),
     # Party nights
@@ -329,7 +330,6 @@ PHOTO_RULES = {
     "spa": ("too soft? too strong?", "Say \"nak nak\" or \"bao bao\".", "Nak nak means stronger, bao bao means gently. Your therapist will happily adjust."),
     # Eat & drink
     "coffee": ("small things", "Shoes off when you see them lined up.", "At the door of a shop, cafe or home, leave yours there too."),
-    "world": ("ordering", "Say \"mai phet\" for not spicy.", "Thai spicy is spicier than you think, even in western kitchens."),
     "bars": ("after sunset", "Take a taxi home.", "If you've been drinking, leave the scooter for the morning."),
     # Party nights
     "beach": ("look after each other", "Bring water, keep your friends close.", "Never swim at night, and keep your phone and cash zipped away."),
