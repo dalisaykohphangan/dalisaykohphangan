@@ -58,9 +58,11 @@ FOOD = [
   ("Pork Leg Restaurant", "Thong Sala", "A local spot for braised pork leg and Thai noodle soup. Open for lunch.", [("", "Pork Leg Restaurant Koh Phangan")]),
   ("Uncle Teum's Duck Noodle &amp; Crispy Pork", "Maduea Wan", "A local favourite for duck noodles and crispy pork, with seats around a little pond and waterfall. Go early, as it closes when the food runs out.", [("", "Uncle Teum's Duck Noodle Crispy Pork Koh Phangan")]),
  ], None),
- ("markets", "Night markets &amp; street food", "Two weekly markets worth planning your evening around.", [
+ ("markets", "Night markets &amp; street food", "Weekly night markets worth planning your evening around, plus everyday food courts in town.", [
   ("Saturday Night Market", "Thong Sala", "Explore the walking street on Saturday evening for street food, sweet treats, shopping and a lively atmosphere.", [("", "Thong Sala Saturday Walking Street Koh Phangan")]),
   ("Sunday Night Market", "Chaloklum", "Visit the fishing village on Sunday evening for food stalls, desserts and a lovely atmosphere by the waterfront.", [("", "Sunday Market Chaloklum Koh Phangan")]),
+  ("Pantip Market", "Thong Sala", "Open every day until late: street food stalls, fruit shakes, mango sticky rice and a food court, all in one place.", [("", "Pantip Market Koh Phangan|ChIJD5WTQX7-VDARPD-n3gEhHtE")]),
+  ("Phangan Food Court", "Thong Sala", "A food court with lots of stalls under one roof: Thai food, salads, burritos, shawarma and more. Cheap and easy for lunch or dinner.", [("", "Phangan Food Court Koh Phangan|ChIJubHbH4D-VDARp7iv4nCZcbs")]),
  ], None),
  ("coffee", "Coffee, breakfast &amp; bakeries", "Specialty coffee, brunch, fresh bread and pastries.", [
   ("Young Son Cafe", "Wok Tum", "Specialty coffee and a peaceful spot to start your morning.", [("", "Young Son Cafe Koh Phangan")]),
