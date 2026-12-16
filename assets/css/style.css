@@ -4329,3 +4329,4 @@ body.page-ed.page-booklet.page-guide--party {
   gap: 0.6rem 1.6rem;
   margin: 0;
 }
+.page-booklet.page-guide--party .ed-band__note { color: #f6efe2; }

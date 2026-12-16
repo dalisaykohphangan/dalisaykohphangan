@@ -171,7 +171,7 @@ def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
         html = html.replace(own, own.replace("<a ", '<a aria-current="page" ', 1), 1)
     extra = " page-ed" if editorial else ""
     if editorial:
-        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet12"', 1)
+        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet13"', 1)
     if filename in BOOKLET_PAGES:
         # Booklet look (same as the printed guest guide): cream paper, red + olive, serif titles.
         extra += " page-booklet"
