@@ -309,8 +309,6 @@ RULES = {
                 "Visiting a temple? Shoulders and knees covered, and shoes off at the door."),
     "boats": ("reef friendly", "Never stand on coral.",
               "Reef-safe sunscreen only, and look with your eyes, not your feet."),
-    "hikes": ("every ride", "Helmet on, always.",
-              "It's the law, the police check every day, and it could save your life. Never drink and ride."),
     # Eat & drink
     "thai": ("please!", "Dress respectfully off the beach.",
                 "Gents, shirts on. Ladies, swimwear and revealing outfits are for the beach. In shops, cafes, restaurants and the supermarket, covering up is a sign of respect here."),
@@ -319,8 +317,8 @@ RULES = {
     # Party nights
     "moon": ("after the party", "Cover up on the way home.",
              "Party outfits are for the party. Gents, shirts on, and ladies, cover up in shops, the 7-Eleven and taxis."),
-    "jungle": ("every ride", "Never drink and ride.",
-               "Take a taxi to and from the party. Roads are dark and steep, and the police check helmets and alcohol."),
+    "jungle": ("every ride", "Helmet on, and never drink and ride.",
+               "It's the law and the police check every day, especially around parties. Take a taxi to and from the party."),
 }
 
 # Short rules pinned on the section photos (booklet pages).
@@ -328,7 +326,6 @@ PHOTO_RULES = {
     # Things to do
     "hikes": ("leave no trace", "Take your rubbish home.", "Leave the jungle and the beaches as you found them."),
     "muaythai": ("speak a little thai", "A few words go a long way.", "Sawasdee (hello), khop khun (thank you), mai pen rai (no worries). Men end with \"khrap\", women with \"kha\"."),
-    "yoga": ("in the shala", "Quiet voices, phones on silent.", "Arrive a few minutes early and leave your shoes at the door."),
     "spa": ("too strong?", "Say \"bao bao\".", "It means gently. Your therapist will happily adjust."),
     # Eat & drink
     "coffee": ("small things", "Shoes off when you see them lined up.", "At the door of a shop, cafe or home, leave yours there too."),
