@@ -4273,21 +4273,25 @@ body.page-ed.page-booklet {
   font-size: clamp(1rem, 1.4vw, 1.2rem);
 }
 
-/* On phones the photo is too small to hold it: the rule sits under the photo like a strip. */
+/* On phones the photo is too small to hold it: a copy of the rule sits under the photo, like a strip. */
+.page-booklet .ed-band__rule--below { display: none; }
+
 @media (max-width: 700px) {
+  .page-booklet .ed-band__frame .ed-band__rule,
   .page-booklet .ed-band__frame:has(.ed-band__rule)::before { display: none; }
-  .page-booklet .ed-band__rule {
+  .page-booklet .ed-band__rule--below {
+    display: block;
     position: static;
     max-width: none;
-    padding: 1rem 1.1rem 0;
+    padding: 1.1rem 1.1rem 0;
     text-align: center;
     color: var(--ed-ink);
     text-shadow: none;
   }
-  .page-booklet .ed-band__rule .ed-rule__kicker { justify-content: center; color: var(--bk-red); }
-  .page-booklet .ed-band__rule .ed-rule__kicker .ed-scribble { color: var(--ed-ink); }
-  .page-booklet .ed-band__rule .ed-rule__head { color: var(--bk-red); }
-  .page-booklet .ed-band__rule .ed-rule__text { margin: 0.5rem auto 0; }
+  .page-booklet .ed-band__rule--below .ed-rule__kicker { justify-content: center; color: var(--bk-red); }
+  .page-booklet .ed-band__rule--below .ed-rule__kicker .ed-scribble { color: var(--ed-ink); }
+  .page-booklet .ed-band__rule--below .ed-rule__head { color: var(--bk-red); }
+  .page-booklet .ed-band__rule--below .ed-rule__text { margin: 0.5rem auto 0; }
 }
 
 /* Party nights (dark page): rules in the party colours. */
@@ -4326,7 +4330,7 @@ body.page-ed.page-booklet.page-guide--party {
 .page-booklet.page-guide--party .ed-sec__intro { color: rgba(236, 231, 218, 0.82); }
 .page-booklet.page-guide--party main .btn { color: #091714; }
 .page-booklet.page-guide--party main .btn:hover { background: #e04893; border-color: #e04893; }
-.page-booklet.page-guide--party .ed-band__rule .ed-rule__kicker { color: #ff9fcf; }
+.page-booklet.page-guide--party .ed-band__frame .ed-band__rule .ed-rule__kicker { color: #ff9fcf; }
 .page-booklet.page-guide--party .ed-hero__photo {
   -webkit-mask-image: none;
   mask-image: none;

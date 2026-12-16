@@ -171,7 +171,7 @@ def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
         html = html.replace(own, own.replace("<a ", '<a aria-current="page" ', 1), 1)
     extra = " page-ed" if editorial else ""
     if editorial:
-        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet10"', 1)
+        html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet11"', 1)
     if filename in BOOKLET_PAGES:
         # Booklet look (same as the printed guest guide): cream paper, red + olive, serif titles.
         extra += " page-booklet"
@@ -272,8 +272,12 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
                              f'<p class="ed-rule__text">{text}</p></div>')
                 size = BAND_SIZES[nb % len(BAND_SIZES)]
                 nb += 1
+                below = ""
+                if 'class="ed-band__rule"' in note:
+                    rule_html = note[note.index('<div class="ed-band__rule">'):]
+                    below = rule_html.replace('class="ed-band__rule"', 'class="ed-band__rule ed-band__rule--below"', 1)
                 main += (f'<figure class="ed-band ed-band--{size}"><div class="wrap"><div class="ed-band__frame"><img src="{src}" alt="{alt}" '
-                         f'loading="lazy" decoding="async">{note}</div></div></figure>\n\n')
+                         f'loading="lazy" decoding="async">{note}</div>{below}</div></figure>\n\n')
                 g = tuple(g[:4]) + ("",) + tuple(g[5:])
             main += ed_section(n, *g, photos=(photos or {}).get(g[0]))
             n += 1
@@ -303,7 +307,9 @@ RULES = {
     "beaches": ("please!", "Dress respectfully off the beach.",
                 "Gents, shirts on. Ladies, swimwear and revealing outfits are for the beach. In shops, cafes, restaurants and the supermarket, covering up is a sign of respect here. "
                 "Visiting a temple? Shoulders and knees covered, and shoes off at the door."),
-    "boats": ("every ride", "Helmet on, always.",
+    "boats": ("reef friendly", "Never stand on coral.",
+              "Reef-safe sunscreen only, and look with your eyes, not your feet."),
+    "hikes": ("every ride", "Helmet on, always.",
               "It's the law, the police check every day, and it could save your life. Never drink and ride."),
     # Eat & drink
     "thai": ("please!", "Dress respectfully off the beach.",
@@ -321,7 +327,6 @@ RULES = {
 PHOTO_RULES = {
     # Things to do
     "hikes": ("leave no trace", "Take your rubbish home.", "Leave the jungle and the beaches as you found them."),
-    "boats": ("reef friendly", "Never stand on coral.", "Reef-safe sunscreen only, and look with your eyes, not your feet."),
     "muaythai": ("speak a little thai", "A few words go a long way.", "Sawasdee (hello), khop khun (thank you), mai pen rai (no worries). Men end with \"khrap\", women with \"kha\"."),
     "yoga": ("in the shala", "Quiet voices, phones on silent.", "Arrive a few minutes early and leave your shoes at the door."),
     "spa": ("too strong?", "Say \"bao bao\".", "It means gently. Your therapist will happily adjust."),
