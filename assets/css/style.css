@@ -4116,3 +4116,66 @@ body.page-ed.page-booklet {
 @media (max-width: 760px) {
   .page-booklet .ed-band img[src*="padel-green"] { aspect-ratio: 16 / 10; }
 }
+
+/* "Need help getting around?": rentals as tidy rows, like the booklet's contact lists. */
+.ed-rentals {
+  list-style: none;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  width: min(100%, 46rem);
+  border-top: 1px solid var(--ed-ink);
+}
+
+.ed-rentals li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "name links" "where links";
+  align-items: center;
+  gap: 0.15rem 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--ed-rule);
+  text-align: left;
+}
+
+.ed-rentals__name {
+  grid-area: name;
+  font-family: var(--ed-display);
+  font-size: clamp(1.4rem, 2.2vw, 1.8rem);
+  line-height: 1.1;
+}
+
+.ed-rentals__where {
+  grid-area: where;
+  font-family: "DM Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.ed-rentals__links {
+  grid-area: links;
+  font-family: "DM Mono", ui-monospace, monospace;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.ed-rentals a {
+  color: var(--bk-red, inherit);
+}
+
+.ed-cta__note {
+  margin: 0.4rem 0 0.6rem;
+  max-width: 34rem;
+  font-family: var(--ed-display);
+  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+  line-height: 1.35;
+}
+
+@media (max-width: 560px) {
+  .ed-rentals li {
+    grid-template-columns: 1fr;
+    grid-template-areas: "name" "where" "links";
+  }
+  .ed-rentals__links { margin-top: 0.35rem; }
+}
