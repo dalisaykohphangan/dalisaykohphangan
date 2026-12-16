@@ -280,7 +280,7 @@ BANDS = {
     "hikes": ("assets/img/guide/booklet/jungle-waterfall.jpg", "Waterfall falling over rocks in the jungle"),
     "boats": ("assets/img/guide/booklet/boat.jpg", "Longtail boat on clear turquoise water"),
     "fitness": ("assets/img/guide/booklet/hike.jpg", "Aerial view of a white sand cove with turquoise water and granite boulders"),
-    "muaythai": ("assets/img/guide/muaythai.jpg", "Muay Thai fighter in the ring"),
+    "muaythai": ("assets/img/guide/booklet/muaythai-gym.jpg", "Two fighters sparring in a wooden Muay Thai gym"),
     "padel": ("assets/img/guide/booklet/padel-green.jpg", "Padel racket and two balls on a green court"),
     "yoga": ("assets/img/guide/booklet/yoga-deck.jpg", "Meditating on a wooden deck at sunrise, jungle behind"),
     "spa": ("assets/img/guide/booklet/massage-stones.jpg", "Hot stone massage with white flowers"),

@@ -4051,3 +4051,7 @@ body.page-ed.page-booklet {
 .page-booklet .ed-band img[src*="yoga-deck"] {
   object-position: 50% 38%;
 }
+
+.page-booklet .ed-band img[src*="muaythai-gym"] {
+  object-position: 50% 36%;
+}
