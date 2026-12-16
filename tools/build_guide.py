@@ -301,9 +301,8 @@ def ed_page(filename, body_class, title_html, intro, scribble, hero_photo, other
 RULES = {
     # Things to do
     "beaches": ("please!", "Dress respectfully off the beach.",
-                "Gents, shirts on. Ladies, swimwear and revealing outfits are for the beach. In shops, cafes, restaurants and the supermarket, covering up is a sign of respect here."),
-    "hikes": ("temples too", "Cover up for temples.",
-              "Shoulders and knees covered, shoes off at the door, and never point your feet at a Buddha image."),
+                "Gents, shirts on. Ladies, swimwear and revealing outfits are for the beach. In shops, cafes, restaurants and the supermarket, covering up is a sign of respect here. "
+                "Visiting a temple? Shoulders and knees covered, and shoes off at the door."),
     "boats": ("every ride", "Helmet on, always.",
               "It's the law, the police check every day, and it could save your life. Never drink and ride."),
     # Eat & drink
