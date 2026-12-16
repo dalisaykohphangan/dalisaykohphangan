@@ -144,6 +144,10 @@ def page(filename, body_class, eyebrow, title_html, intro, other, groups, cta, m
     print(f"{filename}: {sum(len(g[3]) for g in guides)} places")
 
 
+# Pages with the booklet look (live). Eat & drink joins when the user says publish.
+BOOKLET_PAGES = ("todo.html",)
+
+
 def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
     html = re.sub(r'<main id="main">.*?</main>', lambda m: main, TEMPLATE, flags=re.S)
     if editorial:
@@ -166,7 +170,7 @@ def write(filename, body_class, main, meta_title, meta_desc, editorial=False):
     if own:
         html = html.replace(own, own.replace("<a ", '<a aria-current="page" ', 1), 1)
     extra = " page-ed" if editorial else ""
-    if filename in ("todo.html", "food.html"):
+    if filename in BOOKLET_PAGES:
         # Booklet look (same as the printed guest guide): cream paper, red + olive, serif titles.
         extra += " page-booklet"
         html = html.replace('href="assets/css/style.css"', 'href="assets/css/style.css?v=booklet4"', 1)
@@ -331,7 +335,7 @@ ed_page("food.html", "page-guide--food",
          "brings food from restaurants around the island to your door."),
         "Eat & Drink — Dalisay Koh Phangan",
         "Dalisay's favourite places to eat and drink on Koh Phangan: cafes near Hin Kong, Thai food, night markets, bakeries and sunset bars.",
-        bands=BANDS)
+        bands=BANDS if "food.html" in BOOKLET_PAGES else None)
 
 CALLS = [
     ("At Dalisay", "For property emergencies, voice call us any time on WhatsApp or by phone.",
