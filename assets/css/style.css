@@ -4017,3 +4017,13 @@ body.page-ed.page-booklet {
 }
 
 .page-booklet .ed-band + .ed-sec { padding-top: clamp(2rem, 4vw, 3rem); }
+
+/* Yoga photo: a little taller so the whole person (head to mat) fits the frame. */
+.page-booklet .ed-band img[src*="yoga-deck"] {
+  aspect-ratio: 2 / 1;
+  object-position: 50% 38%;
+}
+
+@media (max-width: 600px) {
+  .page-booklet .ed-band img[src*="yoga-deck"] { aspect-ratio: 3 / 2; }
+}
